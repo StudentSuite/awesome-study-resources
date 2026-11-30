@@ -4667,5 +4667,12 @@
     "description": "Revise Edexcel and Cambridge IGCSE with spec-mapped notes, quizzes, and 3D diagrams (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "Hannes Chord Progression Generator",
+    "url": "https://hannes-software.com/tools/chord-progression-generator/",
+    "description": "Hear Roman-numeral chord progressions and export separate chord, bass, and drum MIDI tracks (free).",
+    "section": "By Subject",
+    "subsection": "Music"
   }
 ]
