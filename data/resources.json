@@ -4667,5 +4667,12 @@
     "description": "Revise Edexcel and Cambridge IGCSE with spec-mapped notes, quizzes, and 3D diagrams (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "TI-84 Calculator Online",
+    "url": "https://ti84calculator.app/",
+    "description": "Graph functions, tables, statistics, and matrices with TI-84 menus (free).",
+    "section": "Diagramming & STEM Tools",
+    "subsection": null
   }
 ]
