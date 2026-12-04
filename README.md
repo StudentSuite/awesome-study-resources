@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-667-blue)
+![Resources](https://img.shields.io/badge/resources-669-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 127 |
+| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 129 |
 | <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 412 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 13 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 19 |
@@ -58,12 +58,13 @@ Official and community prep for the big exams and curricula.
 ### A-Level
 
 <details open>
-<summary>A-Level (11 resources)</summary>
+<summary>A-Level (12 resources)</summary>
 
 - **[A Level Physics Online](https://www.alevelphysicsonline.com/)** - Free A-Level Physics revision notes with worked explanations and past paper guidance (free).
 - **[BBC Bitesize](https://www.bbc.co.uk/bitesize)** - Free curriculum-aligned revision across every core A-Level subject (free).
 - **[Chemguide](https://www.chemguide.co.uk)** - Explains A-Level chemistry topics clearly with worked examples (free).
 - **[Get Revising](https://getrevising.co.uk)** - Free revision timetables, flashcards, and a shared notes library (free).
+- **[iTutorOnline UCAS Points Calculator](https://itutoronline.com/tools/ucas-points-calculator)** - Convert A-Level and other grades into UCAS tariff points (free).
 - **[Physics & Maths Tutor](https://www.physicsandmathstutor.com)** - Free past papers, mark schemes, and notes across subjects (free).
 - **[Revision Science](https://revisionscience.com)** - Free GCSE and A-Level science revision notes, videos, and past papers (free).
 - **[Revision World](https://revisionworld.com/a2-level-level-revision)** - Free A-Level revision guides, past papers, and quizzes across many subjects (free).
@@ -186,11 +187,12 @@ Official and community prep for the big exams and curricula.
 ### IB (IBDP)
 
 <details open>
-<summary>IB (IBDP) (11 resources)</summary>
+<summary>IB (IBDP) (12 resources)</summary>
 
 - **[BioCentral IB](https://biocentral-ib.com/)** - Revise IB Biology with syllabus-ordered notes, slides, and exam-style questions (freemium).
 - **[IB Doctor Command Terms](https://ibdoctor.co.uk/resources/command-terms)** - Explains what each IB command term asks for (free).
 - **[IB Documents](https://www.ibdocuments.com/)** - Free archive of IB past papers and resources (free).
+- **[iTutorOnline IB Points Calculator](https://itutoronline.com/tools/ib-points-calculator)** - Add up IB subject grades and core points into a Diploma total (free).
 - **[MyRevisionAgent](https://myrevisionagent.com)** - Grades TOK essays, Extended Essays, and IAs against official IB rubrics (freemium).
 - **[Nail IB](https://nailib.com)** - Examiner-led videos, past papers, and question banks for the IB Diploma (freemium).
 - **[Revision Village](https://www.revisionvillage.com)** - Video lessons and worked past papers built around the IB Math syllabus (freemium).

@@ -2317,6 +2317,20 @@
     "subsection": "Media Studies"
   },
   {
+    "name": "iTutorOnline IB Points Calculator",
+    "url": "https://itutoronline.com/tools/ib-points-calculator",
+    "description": "Add up IB subject grades and core points into a Diploma total (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "IB (IBDP)"
+  },
+  {
+    "name": "iTutorOnline UCAS Points Calculator",
+    "url": "https://itutoronline.com/tools/ucas-points-calculator",
+    "description": "Convert A-Level and other grades into UCAS tariff points (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "A-Level"
+  },
+  {
     "name": "8notes",
     "url": "https://www.8notes.com",
     "description": "Download sheet music for 25+ instruments (freemium).",
