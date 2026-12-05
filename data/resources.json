@@ -1,5 +1,12 @@
 [
   {
+    "name": "Melingva",
+    "url": "https://melingva.com/",
+    "description": "Learn English, French, Spanish or German vocabulary by typing missing words in sentences (freemium).",
+    "section": "By Subject",
+    "subsection": "Foreign Languages"
+  },
+  {
     "name": "Printable Flashcard Maker",
     "url": "https://flashcards.code-harmony.top/",
     "description": "Turn text, images or spreadsheet lists into printable PDFs (free).",
