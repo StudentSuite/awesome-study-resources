@@ -4681,5 +4681,12 @@
     "description": "Builds a day-by-day plan from official language-exam materials (free, open source).",
     "section": "By Subject",
     "subsection": "Foreign Languages"
+  },
+  {
+    "name": "TI84 Calculator Plus",
+    "url": "https://ti84calculatorplus.com/",
+    "description": "Free online TI-84 graphing calculator emulator with student guides (free).",
+    "section": "By Subject",
+    "subsection": "Mathematics"
   }
 ]
