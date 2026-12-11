@@ -305,8 +305,8 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 - **[MathsGenie](https://mathsgenie.co.uk/)** - Find GCSE and A-Level Maths videos, worksheets, and past papers by topic (freemium).
 - **[Paul's Online Math Notes](https://tutorial.math.lamar.edu)** - Free, thorough notes and examples from algebra to differential equations (free).
 - **[TI84 Calculator Plus](https://ti84calculatorplus.com/)** - Free online TI-84 graphing calculator emulator with student guides (free).
-</details>
 
+</details>
 
 ### Statistics
 
