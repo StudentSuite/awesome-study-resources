@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-669-blue)
+![Resources](https://img.shields.io/badge/resources-670-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -36,7 +36,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 127 |
 | <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 414 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 13 |
-| <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 19 |
+| <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 20 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 14 |
 | <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 13 |
 | <span role="img" aria-label="AI and Academic Integrity icon">⚖️</span> | [AI & Academic Integrity](#ai--academic-integrity) | 10 |
@@ -1036,9 +1036,10 @@ Capture, link, and organize what you learn.
 Remember more with less rereading.
 
 <details open>
-<summary>Flashcards & Spaced Repetition (19 resources)</summary>
+<summary>Flashcards & Spaced Repetition (20 resources)</summary>
 
 - **[Anki](https://apps.ankiweb.net)** - Free, open-source spaced-repetition flashcards with huge shared decks (free).
+- **[AnswerOnCue](https://github.com/r-hural/Answer-On-Cue)** - Practise oral exams aloud from your notes, with AI feedback; Windows, needs an API key (free, open source).
 - **[Brainscape](https://www.brainscape.com)** - Confidence-based repetition flashcards (freemium).
 - **[BrioVocab](https://briovocab.com/)** - Practice French vocabulary with spaced repetition, spelling, and pronunciation (freemium).
 - **[LearnClash](https://learnclash.com)** - Duel friends on any topic, with explanations after each answer (freemium).
