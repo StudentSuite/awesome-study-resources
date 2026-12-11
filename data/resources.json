@@ -4681,5 +4681,12 @@
     "description": "Builds a day-by-day plan from official language-exam materials (free, open source).",
     "section": "By Subject",
     "subsection": "Foreign Languages"
+  },
+  {
+    "name": "AnswerOnCue",
+    "url": "https://github.com/r-hural/Answer-On-Cue",
+    "description": "Practise oral exams aloud from your notes, with AI feedback; Windows, needs an API key (free, open source).",
+    "section": "Flashcards & Spaced Repetition",
+    "subsection": null
   }
 ]
