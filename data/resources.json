@@ -1631,13 +1631,6 @@
     "subsection": "Classical Civilisation"
   },
   {
-    "name": "Revision World",
-    "url": "https://revisionworld.com/content/classical-civilisation",
-    "description": "Free OCR GCSE Classical Civilisation revision guides and resources (free).",
-    "section": "By Subject",
-    "subsection": "Classical Civilisation"
-  },
-  {
     "name": "Study Rocket",
     "url": "https://studyrocket.co.uk",
     "description": "Free exam board-specific GCSE Classical Civilisation revision content (free).",
@@ -1893,13 +1886,6 @@
     "name": "Get Revising",
     "url": "https://getrevising.co.uk/resources/level/gcse/subjects/health_and_social_care",
     "description": "Free class notes, flashcards, and quizzes for GCSE Health and Social Care (free).",
-    "section": "By Subject",
-    "subsection": "Health and Social Care"
-  },
-  {
-    "name": "Revision World",
-    "url": "https://revisionworld.com/exam-subjects/health-and-social-care",
-    "description": "Free revision guides and resources for Health and Social Care (free).",
     "section": "By Subject",
     "subsection": "Health and Social Care"
   },
@@ -2436,13 +2422,6 @@
     "subsection": "Dance"
   },
   {
-    "name": "Revision World",
-    "url": "https://revisionworld.com/exam-subjects/dance",
-    "description": "Free GCSE and A-Level Dance revision guides by exam board (free).",
-    "section": "By Subject",
-    "subsection": "Dance"
-  },
-  {
     "name": "Save My Exams",
     "url": "https://www.savemyexams.com",
     "description": "Revision notes, topic questions, and past papers for GCSE and A-Level Dance (freemium).",
@@ -2600,13 +2579,6 @@
     "name": "StudyDaily",
     "url": "https://www.studydaily.app/en",
     "description": "Spaced-repetition flashcards that import Anki decks with review history (freemium).",
-    "section": "Flashcards & Spaced Repetition",
-    "subsection": null
-  },
-  {
-    "name": "StudyLoop",
-    "url": "https://studyloop-liard.vercel.app",
-    "description": "Paste notes or a PDF, get an instant flashcard deck with built-in spaced repetition (free).",
     "section": "Flashcards & Spaced Repetition",
     "subsection": null
   },
