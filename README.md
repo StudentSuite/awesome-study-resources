@@ -41,7 +41,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 13 |
 | <span role="img" aria-label="AI and Academic Integrity icon">⚖️</span> | [AI & Academic Integrity](#ai--academic-integrity) | 10 |
 | <span role="img" aria-label="Diagramming and STEM Tools icon">📐</span> | [Diagramming & STEM Tools](#diagramming--stem-tools) | 12 |
-| <span role="img" aria-label="Building Software / Learn to Code icon">💻</span> | [Building Software / Learn to Code](#building-software--learn-to-code) | 20 |
+| <span role="img" aria-label="Building Software / Learn to Code icon">💻</span> | [Building Software / Learn to Code](#building-software--learn-to-code) | 21 |
 | <span role="img" aria-label="YouTube Channels We Trust icon">▶️</span> | [YouTube Channels We Trust](#youtube-channels-we-trust) | 17 |
 | <span role="img" aria-label="Great Textbooks icon">📕</span> | [Great Textbooks](#great-textbooks) | 10 |
 
@@ -1186,7 +1186,7 @@ Go from first line to shipped project.
 ### Coding Practice
 
 <details open>
-<summary>Coding Practice (10 resources)</summary>
+<summary>Coding Practice (11 resources)</summary>
 
 - **[Advent of Code](https://adventofcode.com)** - Free annual puzzle set, one bite-sized challenge per day each December (free).
 - **[AtCoder](https://atcoder.jp/)** - Japanese competitive programming platform with regular timed contests (free).
@@ -1194,6 +1194,7 @@ Go from first line to shipped project.
 - **[Codewars](https://www.codewars.com)** - Free, community-built code katas across 55+ languages (free).
 - **[CodinGame](https://www.codingame.com/)** - Practice programming through puzzles and games in 25+ languages (free).
 - **[CSES Problem Set](https://cses.fi/problemset/)** - Solve a curated set of classic algorithm problems (free).
+- **[DiffDojo](https://diffdojo.com)** - Review realistic pull requests with planted bugs and get graded (freemium).
 - **[Exercism](https://exercism.org)** - Free coding exercises with real mentor feedback across 80+ languages (free).
 - **[HackerRank](https://www.hackerrank.com)** - Practice problems across algorithms, data structures, and languages, plus interview prep (freemium).
 - **[LeetCode](https://leetcode.com)** - Practice problems for coding interviews and data structures (freemium).
