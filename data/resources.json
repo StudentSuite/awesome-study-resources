@@ -2513,6 +2513,13 @@
     "subsection": null
   },
   {
+    "name": "Orkas",
+    "url": "https://orkas.ai/",
+    "description": "Organize source notes and draft study summaries in a local-first desktop workspace (freemium).",
+    "section": "Notes & Knowledge Management",
+    "subsection": null
+  },
+  {
     "name": "RemNote",
     "url": "https://www.remnote.com",
     "description": "Notes with built-in spaced-repetition flashcards (freemium).",
