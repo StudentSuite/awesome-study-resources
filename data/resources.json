@@ -4583,22 +4583,22 @@
     "description": "Writes prompts for ChatGPT, Claude, Gemini and other AI tools, 10 free daily (freemium).",
     "section": "Writing, Citations & Reference",
     "subsection": null
- },
- {
+  },
+  {
     "name": "Space Simulator Online",
     "url": "https://spacesimulator.online/",
     "description": "Explore the Solar System, star sizes and galaxies in 3D (free).",
     "section": "By Subject",
     "subsection": "Physics"
- },
- {
+  },
+  {
     "name": "Kiri",
     "url": "https://project-kiri.com/",
     "description": "Times focus blocks on your laptop with a task list and background sounds (freemium).",
     "section": "Task, Time & Planning",
     "subsection": null
- },
- {
+  },
+  {
     "name": "Spaced Repetition Calculator",
     "url": "https://productive.fish/spaced-repetition-calculator/",
     "description": "Plan topic reviews before an exam and add them to your calendar (free).",
@@ -4652,6 +4652,13 @@
     "url": "https://openexamhub.org/exams",
     "description": "Builds a day-by-day plan from official language-exam materials (free, open source).",
     "section": "By Subject",
+    "subsection": "Foreign Languages"
+  },
+  {
+    "section": "By Subject",
+    "url": "https://play.google.com/store/apps/details?id=local.livebridge.free",
+    "name": "LiveBridge",
+    "description": "Compare spoken phrases with translated subtitles on Android broadcasts (freemium).",
     "subsection": "Foreign Languages"
   }
 ]
