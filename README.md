@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-669-blue)
+![Resources](https://img.shields.io/badge/resources-665-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -34,9 +34,9 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | Icon | Section | Resources |
 | :-: | --- | :-: |
 | <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 127 |
-| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 414 |
+| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 411 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 13 |
-| <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 19 |
+| <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 18 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 14 |
 | <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 13 |
 | <span role="img" aria-label="AI and Academic Integrity icon">⚖️</span> | [AI & Academic Integrity](#ai--academic-integrity) | 10 |
@@ -674,14 +674,13 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Classical Civilisation
 
 <details open>
-<summary>Classical Civilisation (11 resources)</summary>
+<summary>Classical Civilisation (10 resources)</summary>
 
 - **[Advocating Classics Education](https://aceclassics.org.uk)** - University-backed project sharing GCSE and A-Level Classical Civilisation teaching resources (free).
 - **[Get Revising](https://getrevising.co.uk/resources/level/gcse/subjects/classical_civilization)** - Free class notes, flashcards, and quizzes for GCSE Classical Civilisation (free).
 - **[Livius](https://www.livius.org/)** - Reads articles on Greek, Roman, and Near Eastern history (free).
 - **[Perseus Digital Library](https://www.perseus.tufts.edu)** - Free searchable library of classical Greek and Latin texts and tools (free).
 - **[Primrose Kitten](https://www.youtube.com/@PrimroseKitten)** - Free video revision covering GCSE Classical Civilisation topics (free).
-- **[Revision World](https://revisionworld.com/content/classical-civilisation)** - Free OCR GCSE Classical Civilisation revision guides and resources (free).
 - **[Study Rocket](https://studyrocket.co.uk)** - Free exam board-specific GCSE Classical Civilisation revision content (free).
 - **[The Classical Association](https://classicalassociation.org/resources/)** - Find teaching resources on the ancient Greek and Roman world (free).
 - **[Theoi Greek Mythology](https://www.theoi.com/)** - Free, primary-source encyclopedia of Greek mythology, art, and texts (free).
@@ -788,14 +787,13 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Health and Social Care
 
 <details open>
-<summary>Health and Social Care (11 resources)</summary>
+<summary>Health and Social Care (10 resources)</summary>
 
 - **[BBC Bitesize](https://www.bbc.co.uk/bitesize)** - Free curriculum-aligned Health and Social Care revision (free).
 - **[Get Revising](https://getrevising.co.uk/resources/level/gcse/subjects/health_and_social_care)** - Free class notes, flashcards, and quizzes for GCSE Health and Social Care (free).
 - **[NHS](https://www.nhs.uk/)** - Explains conditions, treatments, and care services in plain language (free).
 - **[OpenLearn Health and Social Care](https://www.open.edu/openlearn/health-sports-psychology/health-and-social-care-pathway)** - Free Open University introductory courses on social care, nursing, and mental health (free).
 - **[Revision Genie](https://www.revisiongenie.com/subject/gcse/health-and-social-care)** - AI tutor with free practice questions for GCSE Health and Social Care (freemium).
-- **[Revision World](https://revisionworld.com/exam-subjects/health-and-social-care)** - Free revision guides and resources for Health and Social Care (free).
 - **[Social Care Institute for Excellence](https://www.scie.org.uk/)** - Free guidance on social care practice, safeguarding, and policy (free).
 - **[Study Rocket](https://studyrocket.co.uk/revision/gcse-health-and-social-care-ccea)** - Free exam board-specific GCSE Health and Social Care revision content (free).
 - **[The King's Fund](https://www.kingsfund.org.uk/)** - Read independent analysis of health and social care policy in England (free).
@@ -989,13 +987,12 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Dance
 
 <details open>
-<summary>Dance (10 resources)</summary>
+<summary>Dance (9 resources)</summary>
 
 - **[ABT Ballet Dictionary](https://www.abt.org/explore/learn/ballet-dictionary/)** - Searchable ballet terminology with video demonstrations for each step.
 - **[BBC Bitesize](https://www.bbc.co.uk/bitesize/subjects/zg9jtfr)** - Covers GCSE dance revision notes, videos, and practice questions (free).
 - **[Get Revising](https://getrevising.co.uk/resources/level/gcse/subjects/dance)** - Free class notes, flashcards, and quizzes for GCSE Dance (free).
 - **[Rambert Classroom](https://rambert.org.uk/participation/schools-and-colleges/rambert-classroom/)** - Videos and guides on GCSE and A-Level Dance set works from a professional company (freemium).
-- **[Revision World](https://revisionworld.com/exam-subjects/dance)** - Free GCSE and A-Level Dance revision guides by exam board (free).
 - **[Royal Academy of Dance](https://www.royalacademyofdance.org/)** - Explores ballet syllabi, history, and teaching resources (free).
 - **[Save My Exams](https://www.savemyexams.com)** - Revision notes, topic questions, and past papers for GCSE and A-Level Dance (freemium).
 - **[SimpleStudy UK](https://simplestudy.com/gb/a-level/aqa/dance/revision-notes)** - Teacher-written A-Level Dance revision notes, quizzes, and past papers (freemium).
@@ -1036,7 +1033,7 @@ Capture, link, and organize what you learn.
 Remember more with less rereading.
 
 <details open>
-<summary>Flashcards & Spaced Repetition (19 resources)</summary>
+<summary>Flashcards & Spaced Repetition (18 resources)</summary>
 
 - **[Anki](https://apps.ankiweb.net)** - Free, open-source spaced-repetition flashcards with huge shared decks (free).
 - **[Brainscape](https://www.brainscape.com)** - Confidence-based repetition flashcards (freemium).
@@ -1051,7 +1048,6 @@ Remember more with less rereading.
 - **[Quizlet](https://quizlet.com)** - Fast flashcards and study games (freemium).
 - **[Spaced Repetition Calculator](https://productive.fish/spaced-repetition-calculator/)** - Plan topic reviews before an exam and add them to your calendar (free).
 - **[StudyDaily](https://www.studydaily.app/en)** - Spaced-repetition flashcards that import Anki decks with review history (freemium).
-- **[StudyLoop](https://studyloop-liard.vercel.app)** - Paste notes or a PDF, get an instant flashcard deck with built-in spaced repetition (free).
 - **[SummarizAI](https://summarizai.ink)** - Summarize YouTube lectures into chapters, chat, and flashcards (freemium).
 - **[SuperMemo](https://www.super-memory.com)** - The original spaced-repetition software for building long-term memory (freemium).
 - **[True Recall](https://www.truerecall.app)** - Turn Obsidian notes into spaced-repetition flashcards on desktop and mobile (freemium).
