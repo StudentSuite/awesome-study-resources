@@ -1102,6 +1102,7 @@ Draft, cite, and polish papers.
 - **[Purdue OWL](https://owl.purdue.edu)** - Free reference for writing, grammar, and citation styles (free).
 - **[Quetext](https://www.quetext.com)** - Plagiarism checker with a citation generator, limited free checks (freemium).
 - **[Scite](https://scite.ai/)** - Searches citations to show whether later studies support or contrast a paper (freemium).
+- **[StatementGrader](https://statementgrader.com)** - Rubric-based feedback for Common App, UCAS, and grad personal statements (freemium).
 - **[Yap Voice Typing](https://yapapp.cc/voice-typing-extension)** - Type by voice in any text box, with speech recognized in your browser (free).
 - **[Zotero](https://www.zotero.org)** - Free, open-source reference manager with one-click citations (free).
 
