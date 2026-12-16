@@ -4653,5 +4653,12 @@
     "description": "Builds a day-by-day plan from official language-exam materials (free, open source).",
     "section": "By Subject",
     "subsection": "Foreign Languages"
+  },
+  {
+    "name": "JLPT Read",
+    "url": "https://jlptread.com/jlpt-reading",
+    "description": "Japanese graded reading stories (JLPT N5–N1) with audio, toggleable furigana, kanji stroke order, and printable worksheets (freemium).",
+    "section": "By Subject",
+    "subsection": "Foreign Languages"
   }
 ]
