@@ -829,7 +829,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 
 - **[APA Psychology Topics](https://www.apa.org/topics)** - Summarizes research on psychology topics from the APA (free).
 - **[CrashCourse](https://www.youtube.com/@crashcourse)** - Accessible introductory psychology video series (free).
-- **[ChemScore Pro](https://apchemistrycalculator.com/)** - Predict your AP Chemistry score from MCQ and FRQ results, with unit guides and practice questions (free). - **[Fiveable](https://fiveable.me)** - Study AP Psychology with guides, practice questions, and exam-day reviews (freemium).
+- **[Fiveable](https://fiveable.me)** - Study AP Psychology with guides, practice questions, and exam-day reviews (freemium).
 - **[Noba Project](https://nobaproject.com/)** - Free psychology modules and customizable introductory textbooks (free).
 - **[OpenStax Psychology 2e](https://openstax.org/details/books/psychology-2e)** - Free, peer-reviewed psychology textbook covering the full introductory curriculum (free).
 - **[Psychology Today](https://www.psychologytoday.com/us/basics)** - Browse plain-language articles on mental health and behavior topics (free).
