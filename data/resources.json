@@ -4653,5 +4653,12 @@
     "description": "Builds a day-by-day plan from official language-exam materials (free, open source).",
     "section": "By Subject",
     "subsection": "Foreign Languages"
+  },
+  {
+    "name": "ChemScore Pro",
+    "url": "https://apchemistrycalculator.com/",
+    "description": "Predict your AP Chemistry score from MCQ and FRQ results, with unit guides and practice questions (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "AP"
   }
 ]
