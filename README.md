@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-665-blue)
+![Resources](https://img.shields.io/badge/resources-666-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 127 |
+| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 128 |
 | <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 411 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 13 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 18 |
@@ -95,7 +95,7 @@ Official and community prep for the big exams and curricula.
 ### AP
 
 <details open>
-<summary>AP (10 resources)</summary>
+<summary>AP (11 resources)</summary>
 
 - **[Albert.io](https://www.albert.io)** - Standards-aligned practice questions across every AP subject (freemium).
 - **[AP Central](https://apcentral.collegeboard.org)** - Browse official AP course descriptions, exam formats, and past free-response questions (free).
@@ -104,6 +104,7 @@ Official and community prep for the big exams and curricula.
 - **[AP Review Hub](https://www.apreviewhub.com/)** - Free flashcards, cheat sheets, and FRQ practice for every AP subject (free).
 - **[AP Students](https://apstudents.collegeboard.org)** - The official College Board hub for AP course info and exam details (free).
 - **[Brainscape AP](https://www.brainscape.com/subjects/entrance-exams/ap-exams)** - Adaptive flashcards for every AP subject (freemium).
+- **[ChemScore Pro](https://apchemistrycalculator.com/)** - Predict your AP Chemistry score from MCQ and FRQ results, with unit guides and practice questions (free).
 - **[Fiveable](https://fiveable.me)** - Study with guides, practice questions, and exam-day reviews for all 38 AP subjects (freemium).
 - **[Free AP Practice](https://freeappractice.org/)** - Free, unlimited AP practice questions with instant feedback across 20+ subjects (free).
 - **[Knowt](https://knowt.com/exams/AP)** - Use student-written study guides and flashcards by AP subject and unit (freemium).
