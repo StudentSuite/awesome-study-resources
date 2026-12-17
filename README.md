@@ -104,7 +104,7 @@ Official and community prep for the big exams and curricula.
 - **[AP Review Hub](https://www.apreviewhub.com/)** - Free flashcards, cheat sheets, and FRQ practice for every AP subject (free).
 - **[AP Students](https://apstudents.collegeboard.org)** - The official College Board hub for AP course info and exam details (free).
 - **[Brainscape AP](https://www.brainscape.com/subjects/entrance-exams/ap-exams)** - Adaptive flashcards for every AP subject (freemium).
-- **[ChemScore Pro](https://apchemistrycalculator.com/)** - Predict your AP Chemistry score from MCQ and FRQ results, with unit guides and practice questions (free).
+- **[ChemScore Pro](https://apchemistrycalculator.com/)** - Predict your AP Chemistry score from MCQ and FRQ results, with practice questions (free).
 - **[Fiveable](https://fiveable.me)** - Study with guides, practice questions, and exam-day reviews for all 38 AP subjects (freemium).
 - **[Free AP Practice](https://freeappractice.org/)** - Free, unlimited AP practice questions with instant feedback across 20+ subjects (free).
 - **[Knowt](https://knowt.com/exams/AP)** - Use student-written study guides and flashcards by AP subject and unit (freemium).
