@@ -4667,5 +4667,12 @@
     "description": "Predict your AP Chemistry score from MCQ and FRQ results, with unit guides and practice questions (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "AP"
+  },
+  {
+    "section": "Diagramming & STEM Tools",
+    "url": "https://printablegraphpapers.com/",
+    "name": "Printable Graph Papers",
+    "description": "Print customizable coordinate planes and polar grids as PDFs (free).",
+    "subsection": null
   }
 ]
