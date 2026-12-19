@@ -4688,5 +4688,12 @@
     "description": "Read graded Japanese stories from N5 to N1 with audio and toggleable furigana (freemium).",
     "section": "By Subject",
     "subsection": "Foreign Languages"
+  },
+  {
+    "name": "Word Atlas (Ciguang)",
+    "url": "https://github.com/designfuchen/word-atlas",
+    "description": "Learn 7,298 illustrated IELTS and academic words with an offline FSRS iOS app (freemium).",
+    "section": "Flashcards & Spaced Repetition",
+    "subsection": null
   }
 ]
