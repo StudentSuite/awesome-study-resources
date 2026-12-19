@@ -4674,5 +4674,12 @@
     "name": "Printable Graph Papers",
     "description": "Print customizable coordinate planes and polar grids as PDFs (free).",
     "subsection": null
+  },
+  {
+    "name": "ReadHandwriting",
+    "url": "https://readhandwriting.com/",
+    "description": "Convert handwritten study notes and PDFs into editable Word (.docx) files (freemium).",
+    "section": "Notes & Knowledge Management",
+    "subsection": null
   }
 ]
