@@ -4681,5 +4681,12 @@
     "description": "Transcribe lectures and OCR scans into a searchable library on your own computer (free, open source).",
     "section": "Notes & Knowledge Management",
     "subsection": null
+  },
+  {
+    "name": "JLPT Read",
+    "url": "https://jlptread.com/jlpt-reading",
+    "description": "Read graded Japanese stories from N5 to N1 with audio and toggleable furigana (freemium).",
+    "section": "By Subject",
+    "subsection": "Foreign Languages"
   }
 ]
