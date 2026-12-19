@@ -4695,5 +4695,12 @@
     "description": "Learn 7,298 illustrated IELTS and academic words with an offline FSRS iOS app (freemium).",
     "section": "Flashcards & Spaced Repetition",
     "subsection": null
+  },
+  {
+    "name": "Qiayan KOReader Highlights to Anki",
+    "url": "https://tools.qiayanai.com/tools/koreader-highlights-to-anki/",
+    "description": "Turn KOReader highlights into Anki cards with notes and page references (free).",
+    "section": "Flashcards & Spaced Repetition",
+    "subsection": null
   }
 ]
