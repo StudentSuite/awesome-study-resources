@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-670-blue)
+![Resources](https://img.shields.io/badge/resources-671-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -36,7 +36,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 128 |
 | <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 413 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 14 |
-| <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 18 |
+| <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 19 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 14 |
 | <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 13 |
 | <span role="img" aria-label="AI and Academic Integrity icon">⚖️</span> | [AI & Academic Integrity](#ai--academic-integrity) | 10 |
@@ -1037,7 +1037,7 @@ Capture, link, and organize what you learn.
 Remember more with less rereading.
 
 <details open>
-<summary>Flashcards & Spaced Repetition (18 resources)</summary>
+<summary>Flashcards & Spaced Repetition (19 resources)</summary>
 
 - **[Anki](https://apps.ankiweb.net)** - Free, open-source spaced-repetition flashcards with huge shared decks (free).
 - **[Brainscape](https://www.brainscape.com)** - Confidence-based repetition flashcards (freemium).
@@ -1057,6 +1057,7 @@ Remember more with less rereading.
 - **[True Recall](https://www.truerecall.app)** - Turn Obsidian notes into spaced-repetition flashcards on desktop and mobile (freemium).
 - **[Vaia](https://www.vaia.com)** - Create flashcards with spaced repetition, notes, and study plans (freemium).
 - **[Vocab Routine](https://apps.apple.com/us/app/vocab-routine-jlpt-topik/id6770267735)** - Study Japanese and Korean flashcards with handwriting practice on iOS (freemium).
+- **[Word Atlas (Ciguang)](https://github.com/designfuchen/word-atlas)** - Learn 7,298 illustrated IELTS and academic words with an offline FSRS iOS app (freemium).
 
 </details>
 
