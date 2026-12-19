@@ -4702,5 +4702,12 @@
     "description": "Turn KOReader highlights into Anki cards with notes and page references (free).",
     "section": "Flashcards & Spaced Repetition",
     "subsection": null
+  },
+  {
+    "name": "Free Graph Paper",
+    "url": "https://freegraphpaper.org",
+    "description": "Customize and download printable grid, coordinate, polar, and isometric graph paper PDFs (free).",
+    "section": "By Subject",
+    "subsection": "Mathematics"
   }
 ]
