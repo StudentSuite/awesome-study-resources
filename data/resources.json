@@ -4130,6 +4130,13 @@
     "subsection": "Music"
   },
   {
+    "name": "PitchShiftLab",
+    "url": "https://pitchshiftlab.com/",
+    "description": "Transpose or slow down a song to practise in your key (free).",
+    "section": "By Subject",
+    "subsection": "Music"
+  },
+  {
     "name": "Understanding Media and Culture",
     "url": "https://open.lib.umn.edu/mediaandculture/",
     "description": "Covers media history, theory, and industries in an open textbook (free).",
@@ -4583,22 +4590,22 @@
     "description": "Writes prompts for ChatGPT, Claude, Gemini and other AI tools, 10 free daily (freemium).",
     "section": "Writing, Citations & Reference",
     "subsection": null
- },
- {
+  },
+  {
     "name": "Space Simulator Online",
     "url": "https://spacesimulator.online/",
     "description": "Explore the Solar System, star sizes and galaxies in 3D (free).",
     "section": "By Subject",
     "subsection": "Physics"
- },
- {
+  },
+  {
     "name": "Kiri",
     "url": "https://project-kiri.com/",
     "description": "Times focus blocks on your laptop with a task list and background sounds (freemium).",
     "section": "Task, Time & Planning",
     "subsection": null
- },
- {
+  },
+  {
     "name": "Spaced Repetition Calculator",
     "url": "https://productive.fish/spaced-repetition-calculator/",
     "description": "Plan topic reviews before an exam and add them to your calendar (free).",
@@ -4655,10 +4662,17 @@
     "subsection": "Foreign Languages"
   },
   {
-    "name": "Knovum",
-    "url": "https://madebyzan.github.io/knovum/",
-    "description": "Transcribe lectures and OCR scans into a searchable library on your own computer (free, open source).",
-    "section": "Notes & Knowledge Management",
+    "name": "ChemScore Pro",
+    "url": "https://apchemistrycalculator.com/",
+    "description": "Predict your AP Chemistry score from MCQ and FRQ results, with practice questions (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "AP"
+  },
+  {
+    "section": "Diagramming & STEM Tools",
+    "url": "https://printablegraphpapers.com/",
+    "name": "Printable Graph Papers",
+    "description": "Print customizable coordinate planes and polar grids as PDFs (free).",
     "subsection": null
   }
 ]
