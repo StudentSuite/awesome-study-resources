@@ -4702,5 +4702,12 @@
     "description": "Turn KOReader highlights into Anki cards with notes and page references (free).",
     "section": "Flashcards & Spaced Repetition",
     "subsection": null
+  },
+  {
+    "name": "cv.cm Citation Generator",
+    "url": "https://cv.cm/en/citation-generator/",
+    "description": "Format APA, MLA, Chicago, Harvard and IEEE citations in your browser (free).",
+    "section": "Writing, Citations & Reference",
+    "subsection": null
   }
 ]
