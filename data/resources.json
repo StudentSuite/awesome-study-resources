@@ -4674,5 +4674,12 @@
     "name": "Printable Graph Papers",
     "description": "Print customizable coordinate planes and polar grids as PDFs (free).",
     "subsection": null
+  },
+  {
+    "name": "Knovum",
+    "url": "https://github.com/madebyzan/knovum",
+    "description": "Transcribe lectures and OCR scans into a searchable library on your own computer (free, open source).",
+    "section": "Notes & Knowledge Management",
+    "subsection": null
   }
 ]
