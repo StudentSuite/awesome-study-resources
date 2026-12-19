@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-666-blue)
+![Resources](https://img.shields.io/badge/resources-668-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -33,14 +33,14 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 127 |
-| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 411 |
+| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 128 |
+| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 412 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 13 |
-| <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 19 |
+| <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 18 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 14 |
 | <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 13 |
 | <span role="img" aria-label="AI and Academic Integrity icon">⚖️</span> | [AI & Academic Integrity](#ai--academic-integrity) | 10 |
-| <span role="img" aria-label="Diagramming and STEM Tools icon">📐</span> | [Diagramming & STEM Tools](#diagramming--stem-tools) | 12 |
+| <span role="img" aria-label="Diagramming and STEM Tools icon">📐</span> | [Diagramming & STEM Tools](#diagramming--stem-tools) | 13 |
 | <span role="img" aria-label="Building Software / Learn to Code icon">💻</span> | [Building Software / Learn to Code](#building-software--learn-to-code) | 20 |
 | <span role="img" aria-label="YouTube Channels We Trust icon">▶️</span> | [YouTube Channels We Trust](#youtube-channels-we-trust) | 17 |
 | <span role="img" aria-label="Great Textbooks icon">📕</span> | [Great Textbooks](#great-textbooks) | 10 |
@@ -95,7 +95,7 @@ Official and community prep for the big exams and curricula.
 ### AP
 
 <details open>
-<summary>AP (10 resources)</summary>
+<summary>AP (11 resources)</summary>
 
 - **[Albert.io](https://www.albert.io)** - Standards-aligned practice questions across every AP subject (freemium).
 - **[AP Central](https://apcentral.collegeboard.org)** - Browse official AP course descriptions, exam formats, and past free-response questions (free).
@@ -104,6 +104,7 @@ Official and community prep for the big exams and curricula.
 - **[AP Review Hub](https://www.apreviewhub.com/)** - Free flashcards, cheat sheets, and FRQ practice for every AP subject (free).
 - **[AP Students](https://apstudents.collegeboard.org)** - The official College Board hub for AP course info and exam details (free).
 - **[Brainscape AP](https://www.brainscape.com/subjects/entrance-exams/ap-exams)** - Adaptive flashcards for every AP subject (freemium).
+- **[ChemScore Pro](https://apchemistrycalculator.com/)** - Predict your AP Chemistry score from MCQ and FRQ results, with practice questions (free).
 - **[Fiveable](https://fiveable.me)** - Study with guides, practice questions, and exam-day reviews for all 38 AP subjects (freemium).
 - **[Free AP Practice](https://freeappractice.org/)** - Free, unlimited AP practice questions with instant feedback across 20+ subjects (free).
 - **[Knowt](https://knowt.com/exams/AP)** - Use student-written study guides and flashcards by AP subject and unit (freemium).
@@ -950,7 +951,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Music
 
 <details open>
-<summary>Music (11 resources)</summary>
+<summary>Music (12 resources)</summary>
 
 - **[8notes](https://www.8notes.com)** - Download sheet music for 25+ instruments (freemium).
 - **[Ableton Learning Music](https://learningmusic.ableton.com/)** - Learn beats, scales, and chords through interactive in-browser lessons (free).
@@ -960,6 +961,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 - **[musictheory.net](https://www.musictheory.net)** - Free, interactive lessons and ear-training exercises for music theory basics (free).
 - **[MyMusicTheory](https://mymusictheory.com/)** - Learn music theory with lessons and grade quizzes for ABRSM and Trinity exams (freemium).
 - **[Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)** - Teaches theory and analysis in an open online textbook (free).
+- **[PitchShiftLab](https://pitchshiftlab.com/)** - Transpose or slow down a song to practise in your key (free).
 - **[Plastic Circle of Fifths](https://plastic.audio/circle-of-fifths/)** - Explore every key's signature, chords and relative minor on an interactive circle (free).
 - **[Rick Beato](https://www.youtube.com/@RickBeato)** - In-depth music theory, ear training, and song analysis (free).
 - **[teoria](https://teoria.com)** - Free ear-training drills and music theory reference (free).
@@ -1033,7 +1035,7 @@ Capture, link, and organize what you learn.
 Remember more with less rereading.
 
 <details open>
-<summary>Flashcards & Spaced Repetition (19 resources)</summary>
+<summary>Flashcards & Spaced Repetition (18 resources)</summary>
 
 - **[Anki](https://apps.ankiweb.net)** - Free, open-source spaced-repetition flashcards with huge shared decks (free).
 - **[Brainscape](https://www.brainscape.com)** - Confidence-based repetition flashcards (freemium).
@@ -1053,7 +1055,6 @@ Remember more with less rereading.
 - **[True Recall](https://www.truerecall.app)** - Turn Obsidian notes into spaced-repetition flashcards on desktop and mobile (freemium).
 - **[Vaia](https://www.vaia.com)** - Create flashcards with spaced repetition, notes, and study plans (freemium).
 - **[Vocab Routine](https://apps.apple.com/us/app/vocab-routine-jlpt-topik/id6770267735)** - Study Japanese and Korean flashcards with handwriting practice on iOS (freemium).
-- **[Word Atlas (Ciguang)](https://github.com/designfuchen/word-atlas)** - Visual IELTS and academic vocabulary dataset (7,298 illustrated words, CC BY 4.0) with a native FSRS-6 offline iOS app (freemium).
 
 </details>
 
@@ -1137,7 +1138,7 @@ Know what's allowed, and how to cite AI-assisted work, before you submit. AI-tex
 Graph, compute, and sketch ideas.
 
 <details open>
-<summary>Diagramming & STEM Tools (12 resources)</summary>
+<summary>Diagramming & STEM Tools (13 resources)</summary>
 
 - **[Covalent](https://chempirical.com/covalent/)** - Draw chemical structures that are checked as you draw (free).
 - **[Desmos](https://www.desmos.com)** - Free graphing calculator and classroom activities (free).
@@ -1148,6 +1149,7 @@ Graph, compute, and sketch ideas.
 - **[Mermaid](https://mermaid.js.org/)** - Draw flowcharts and diagrams from text, open source (free).
 - **[MolView](https://molview.org/)** - Explore molecules in 3D and build reaction diagrams in the browser (free).
 - **[PhET Simulations](https://phet.colorado.edu)** - Free interactive simulations for exploring physics, chemistry, biology, and math (free).
+- **[Printable Graph Papers](https://printablegraphpapers.com/)** - Print customizable coordinate planes and polar grids as PDFs (free).
 - **[Space Atlas](https://saramjh.github.io/space_atlas_student/)** - Explore interactive astronomy models and teacher activities (free).
 - **[Tinkercad](https://www.tinkercad.com)** - Design and simulate 3D models, circuits, and code in the browser (freemium).
 - **[Wolfram Alpha](https://www.wolframalpha.com)** - Computational engine for step-by-step math and science (freemium).
