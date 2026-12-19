@@ -4676,9 +4676,23 @@
     "subsection": null
   },
   {
-    "name": "Qiayan KOReader Highlights to Anki",
-    "url": "https://tools.qiayanai.com/tools/koreader-highlights-to-anki/",
-    "description": "Turn KOReader highlights into Anki cards with notes and page references (free).",
+    "name": "Knovum",
+    "url": "https://github.com/madebyzan/knovum",
+    "description": "Transcribe lectures and OCR scans into a searchable library on your own computer (free, open source).",
+    "section": "Notes & Knowledge Management",
+    "subsection": null
+  },
+  {
+    "name": "JLPT Read",
+    "url": "https://jlptread.com/jlpt-reading",
+    "description": "Read graded Japanese stories from N5 to N1 with audio and toggleable furigana (freemium).",
+    "section": "By Subject",
+    "subsection": "Foreign Languages"
+  },
+  {
+    "name": "Word Atlas (Ciguang)",
+    "url": "https://github.com/designfuchen/word-atlas",
+    "description": "Learn 7,298 illustrated IELTS and academic words with an offline FSRS iOS app (freemium).",
     "section": "Flashcards & Spaced Repetition",
     "subsection": null
   }

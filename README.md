@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-669-blue)
+![Resources](https://img.shields.io/badge/resources-671-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -34,8 +34,8 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | Icon | Section | Resources |
 | :-: | --- | :-: |
 | <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 128 |
-| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 412 |
-| <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 13 |
+| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 413 |
+| <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 14 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 19 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 14 |
 | <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 13 |
@@ -540,7 +540,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Foreign Languages
 
 <details open>
-<summary>Foreign Languages (12 resources)</summary>
+<summary>Foreign Languages (13 resources)</summary>
 
 - **[Busuu](https://www.busuu.com/en)** - Structured lessons with feedback from native speakers across 20+ languages (freemium).
 - **[Clozemaster](https://www.clozemaster.com)** - Builds vocabulary through fill-in-the-blank sentences across 50+ languages (freemium).
@@ -548,6 +548,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 - **[Forvo](https://forvo.com/)** - Pronunciation dictionary with native-speaker audio across many languages (freemium).
 - **[HelloTalk](https://www.hellotalk.com/)** - Practice real conversations by chatting with native speakers worldwide (freemium).
 - **[italki](https://www.italki.com)** - Book 1-on-1 sessions with language tutors worldwide (paid).
+- **[JLPT Read](https://jlptread.com/jlpt-reading)** - Read graded Japanese stories from N5 to N1 with audio and toggleable furigana (freemium).
 - **[Language Reactor](https://www.languagereactor.com)** - Learn languages from real video and subtitles (freemium).
 - **[Language Transfer](https://www.languagetransfer.org/)** - Learn a language from audio courses built on understanding, not memorizing (free).
 - **[LingQ](https://www.lingq.com)** - Teaches vocabulary in context by reading and listening to real texts (freemium).
@@ -1010,10 +1011,11 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 Capture, link, and organize what you learn.
 
 <details open>
-<summary>Notes & Knowledge Management (13 resources)</summary>
+<summary>Notes & Knowledge Management (14 resources)</summary>
 
 - **[Glasp](https://glasp.co)** - Highlight web pages, PDFs, and YouTube videos, then export to Markdown or Notion (freemium).
 - **[Joplin](https://joplinapp.org/)** - Free, open-source markdown notes with sync and encryption (free, open source).
+- **[Knovum](https://github.com/madebyzan/knovum)** - Transcribe lectures and OCR scans into a searchable library on your own computer (free, open source).
 - **[Koru](https://www.koru.do)** - Keeps notes, docs, and files offline on your own devices (free, open source).
 - **[Logseq](https://logseq.com)** - Free, open-source outliner for networked notes (free).
 - **[LYT Kit](https://www.linkingyourthinking.com/myideaverse/enter)** - Free starter Obsidian vault for organizing notes and classes (free).
@@ -1047,7 +1049,6 @@ Remember more with less rereading.
 - **[NoteGoblin](https://notegoblin-app.vercel.app)** - Turn your own notes or lecture recordings into flashcards and quizzes (freemium).
 - **[oosync](https://oosync.com)** - Translates textbooks into Hindi and other languages, reads them aloud, makes flashcards (freemium).
 - **[Printable Flashcard Maker](https://flashcards.code-harmony.top/)** - Turn text, images or spreadsheet lists into printable PDFs (free).
-- **[Qiayan KOReader Highlights to Anki](https://tools.qiayanai.com/tools/koreader-highlights-to-anki/)** - Turn KOReader highlights into Anki cards with notes and page references (free).
 - **[Quizlet](https://quizlet.com)** - Fast flashcards and study games (freemium).
 - **[Spaced Repetition Calculator](https://productive.fish/spaced-repetition-calculator/)** - Plan topic reviews before an exam and add them to your calendar (free).
 - **[StudyDaily](https://www.studydaily.app/en)** - Spaced-repetition flashcards that import Anki decks with review history (freemium).
@@ -1056,6 +1057,7 @@ Remember more with less rereading.
 - **[True Recall](https://www.truerecall.app)** - Turn Obsidian notes into spaced-repetition flashcards on desktop and mobile (freemium).
 - **[Vaia](https://www.vaia.com)** - Create flashcards with spaced repetition, notes, and study plans (freemium).
 - **[Vocab Routine](https://apps.apple.com/us/app/vocab-routine-jlpt-topik/id6770267735)** - Study Japanese and Korean flashcards with handwriting practice on iOS (freemium).
+- **[Word Atlas (Ciguang)](https://github.com/designfuchen/word-atlas)** - Learn 7,298 illustrated IELTS and academic words with an offline FSRS iOS app (freemium).
 
 </details>
 
