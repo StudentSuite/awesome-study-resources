@@ -4702,5 +4702,19 @@
     "description": "Turn KOReader highlights into Anki cards with notes and page references (free).",
     "section": "Flashcards & Spaced Repetition",
     "subsection": null
+  },
+  {
+    "name": "eXercise",
+    "url": "https://exerciseslol.com",
+    "description": "Revise Cambridge IGCSE topics with notes, videos, exercise sheets, and marked past-paper practice (freemium).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "IGCSE"
+  },
+  {
+    "name": "eXercise",
+    "url": "https://exerciseslol.com",
+    "description": "Practise Cambridge A-Level past-paper questions with instant marking, notes, and video lessons (freemium).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "A-Level"
   }
 ]
