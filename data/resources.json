@@ -4702,5 +4702,12 @@
     "description": "Turn KOReader highlights into Anki cards with notes and page references (free).",
     "section": "Flashcards & Spaced Repetition",
     "subsection": null
+  },
+  {
+    "name": "Testonome",
+    "url": "https://www.testonome.eu/en/numerical/",
+    "description": "Practise numerical reasoning test questions with tables and charts (free).",
+    "section": "By Subject",
+    "subsection": "Mathematics"
   }
 ]
