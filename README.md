@@ -63,7 +63,7 @@ Official and community prep for the big exams and curricula.
 - **[A Level Physics Online](https://www.alevelphysicsonline.com/)** - Free A-Level Physics revision notes with worked explanations and past paper guidance (free).
 - **[BBC Bitesize](https://www.bbc.co.uk/bitesize)** - Free curriculum-aligned revision across every core A-Level subject (free).
 - **[Chemguide](https://www.chemguide.co.uk)** - Explains A-Level chemistry topics clearly with worked examples (free).
-- **[eXercise](https://exerciseslol.com)** - Practise Cambridge A-Level past-paper questions with instant marking, notes, and video lessons (freemium).
+- **[eXercise](https://exerciseslol.com)** - Practise Cambridge A-Level past-paper questions with instant marking, handouts, and video lessons (freemium).
 - **[Get Revising](https://getrevising.co.uk)** - Free revision timetables, flashcards, and a shared notes library (free).
 - **[Physics & Maths Tutor](https://www.physicsandmathstutor.com)** - Free past papers, mark schemes, and notes across subjects (free).
 - **[Revision Science](https://revisionscience.com)** - Free GCSE and A-Level science revision notes, videos, and past papers (free).
@@ -213,7 +213,7 @@ Official and community prep for the big exams and curricula.
 - **[CIE Notes](https://www.cienotes.com)** - Free Cambridge IGCSE and A-Level notes and past papers (free).
 - **[CtrlAltRevise Pseudocode Practice](https://www.ctrlaltrevise.com/pseudocode-practice)** - Practise 0478/0984 pseudocode with original exercises and answers (free).
 - **[Easy IGCSE](https://easyigcse.com)** - Revise Edexcel and Cambridge IGCSE with spec-mapped notes, quizzes, and 3D diagrams (free).
-- **[eXercise](https://exerciseslol.com)** - Revise Cambridge IGCSE topics with notes, videos, exercise sheets, and marked past-paper practice (freemium).
+- **[eXercise](https://exerciseslol.com)** - Revise Cambridge IGCSE topics with handouts, videos, exercise sheets, and marked past-paper practice (freemium).
 - **[GCE Guide](https://gceguide.com)** - Searchable archive of Cambridge past papers and mark schemes (free).
 - **[PapaCambridge](https://pastpapers.papacambridge.com/)** - Download Cambridge IGCSE past papers, topical questions, and mark schemes (freemium).
 - **[Past Papers Academy](https://pastpapersacademy.com/)** - Free Cambridge IGCSE past papers, topical questions, and revision notes (free).
