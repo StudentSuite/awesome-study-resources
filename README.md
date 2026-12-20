@@ -1025,6 +1025,7 @@ Capture, link, and organize what you learn.
 - **[Obsidian](https://obsidian.md)** - Local-first linked notes with a large plugin ecosystem (free).
 - **[ORANO](https://oranoai.com)** - Turns saved videos and articles into searchable summaries and plans (freemium).
 - **[RemNote](https://www.remnote.com)** - Notes with built-in spaced-repetition flashcards (freemium).
+- **[ReMynd](https://remyndai.com)** - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support (freemium).
 - **[Roam Research](https://roamresearch.com)** - Links notes bidirectionally to build a networked knowledge base (paid).
 - **[Zettlr](https://www.zettlr.com/)** - Open-source Markdown editor built for long academic writing (free).
 
