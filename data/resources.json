@@ -4702,5 +4702,12 @@
     "description": "Turn KOReader highlights into Anki cards with notes and page references (free).",
     "section": "Flashcards & Spaced Repetition",
     "subsection": null
+  },
+  {
+    "name": "Stackboard",
+    "url": "https://getstackboard.com",
+    "description": "Organizes class links into spaces and stacks on Chrome's new tab page (freemium).",
+    "section": "Notes & Knowledge Management",
+    "subsection": null
   }
 ]
