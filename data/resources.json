@@ -4702,5 +4702,12 @@
     "description": "Turn KOReader highlights into Anki cards with notes and page references (free).",
     "section": "Flashcards & Spaced Repetition",
     "subsection": null
+  },
+  {
+    "name": "Lynote AI Study Agent",
+    "url": "https://github.com/lynote-ai/ai-study-agent",
+    "description": "Plan source-grounded study sessions; own-material generation needs API keys (free, open source).",
+    "section": "AI & Academic Integrity",
+    "subsection": null
   }
 ]
