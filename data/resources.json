@@ -4702,5 +4702,12 @@
     "description": "Turn KOReader highlights into Anki cards with notes and page references (free).",
     "section": "Flashcards & Spaced Repetition",
     "subsection": null
+  },
+  {
+    "name": "Focus Sprint",
+    "url": "https://zhukovskyi.space/apps/focus-sprint/",
+    "description": "Starts study sessions with five-minute sprints and blocks distracting phone apps (freemium).",
+    "section": "Task, Time & Planning",
+    "subsection": null
   }
 ]
