@@ -1,5 +1,12 @@
 [
   {
+    "name": "Conspecto",
+    "url": "https://conspecto.org",
+    "description": "Turn notes, PDFs, or lectures into interactive lessons with FSRS reviews (freemium).",
+    "section": "Flashcards & Spaced Repetition",
+    "subsection": null
+  },
+  {
     "name": "Printable Flashcard Maker",
     "url": "https://flashcards.code-harmony.top/",
     "description": "Turn text, images or spreadsheet lists into printable PDFs (free).",
