@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-672-blue)
+![Resources](https://img.shields.io/badge/resources-673-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -34,7 +34,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | Icon | Section | Resources |
 | :-: | --- | :-: |
 | <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 128 |
-| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 413 |
+| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 414 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 14 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 20 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 14 |
@@ -540,8 +540,9 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Foreign Languages
 
 <details open>
-<summary>Foreign Languages (13 resources)</summary>
+<summary>Foreign Languages (14 resources)</summary>
 
+- **[bibooks](https://bibooks.org/languages)** - Read and listen to bilingual audiobooks with each sentence paired with its translation (freemium).
 - **[Busuu](https://www.busuu.com/en)** - Structured lessons with feedback from native speakers across 20+ languages (freemium).
 - **[Clozemaster](https://www.clozemaster.com)** - Builds vocabulary through fill-in-the-blank sentences across 50+ languages (freemium).
 - **[Duolingo](https://www.duolingo.com)** - Learn dozens of languages through gamified lessons (freemium).

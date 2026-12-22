@@ -1323,6 +1323,13 @@
     "subsection": "Foreign Languages"
   },
   {
+    "name": "bibooks",
+    "url": "https://bibooks.org/languages",
+    "description": "Read and listen to bilingual audiobooks with each sentence paired with its translation (freemium).",
+    "section": "By Subject",
+    "subsection": "Foreign Languages"
+  },
+  {
     "name": "Cambridge Latin Course",
     "url": "https://www.cambridgescp.com",
     "description": "Free companion resources for the widely used Cambridge Latin Course (free).",
