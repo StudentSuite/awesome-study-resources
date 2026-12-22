@@ -4702,5 +4702,12 @@
     "description": "Turn KOReader highlights into Anki cards with notes and page references (free).",
     "section": "Flashcards & Spaced Repetition",
     "subsection": null
+  },
+  {
+    "name": "Coal in the Snow",
+    "url": "https://coalinthesnow.org/",
+    "description": "Read sourced histories of foreigners who worked in China, in English and Chinese (free).",
+    "section": "By Subject",
+    "subsection": "History"
   }
 ]
