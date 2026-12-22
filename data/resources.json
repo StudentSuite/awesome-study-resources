@@ -4702,5 +4702,12 @@
     "description": "Turn KOReader highlights into Anki cards with notes and page references (free).",
     "section": "Flashcards & Spaced Repetition",
     "subsection": null
+  },
+  {
+    "name": "100x.study",
+    "url": "https://100x.study",
+    "description": "Practice Digital SAT questions by skill, with explanations and timed tests (freemium).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "SAT"
   }
 ]
