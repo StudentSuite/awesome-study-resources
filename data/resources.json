@@ -3206,6 +3206,13 @@
     "subsection": "Art"
   },
   {
+    "name": "DrawMini",
+    "url": "https://drawmini.com",
+    "description": "Draw in a free browser Paint 11 for people without Windows (free).",
+    "section": "By Subject",
+    "subsection": "Art"
+  },
+  {
     "name": "IMSLP",
     "url": "https://imslp.org",
     "description": "Download free public-domain sheet music for nearly any instrument (free).",
@@ -4708,6 +4715,12 @@
     "url": "https://websitelocker.app",
     "description": "Blocks distracting sites with daily limits and logs study time locally (freemium).",
     "section": "Task, Time & Planning",
+  },
+  {
+    "name": "Stackboard",
+    "url": "https://getstackboard.com",
+    "description": "Organizes class links into spaces and stacks on Chrome's new tab page (freemium).",
+    "section": "Notes & Knowledge Management",
     "subsection": null
   }
 ]
