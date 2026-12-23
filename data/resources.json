@@ -1,5 +1,12 @@
 [
   {
+    "name": "Conspecto",
+    "url": "https://conspecto.org",
+    "description": "Turn notes, PDFs, or lectures into interactive lessons with FSRS reviews (freemium).",
+    "section": "Flashcards & Spaced Repetition",
+    "subsection": null
+  },
+  {
     "name": "Printable Flashcard Maker",
     "url": "https://flashcards.code-harmony.top/",
     "description": "Turn text, images or spreadsheet lists into printable PDFs (free).",
@@ -3213,6 +3220,13 @@
     "subsection": "Art"
   },
   {
+    "name": "DrawMini",
+    "url": "https://drawmini.com",
+    "description": "Draw in a free browser Paint 11 for people without Windows (free).",
+    "section": "By Subject",
+    "subsection": "Art"
+  },
+  {
     "name": "IMSLP",
     "url": "https://imslp.org",
     "description": "Download free public-domain sheet music for nearly any instrument (free).",
@@ -4312,6 +4326,13 @@
     "subsection": "SAT"
   },
   {
+    "name": "WordFlippin SAT vocabulary",
+    "url": "https://www.wordflippin.ai/lists/sat-digital",
+    "description": "Digital SAT words with meanings and example sentences, plus flashcards with spaced review (free tier; paid plan for all features).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "SAT"
+  },
+  {
     "name": "Save My Exams Theory of Knowledge",
     "url": "https://www.savemyexams.com/dp/core/ib/theory-of-knowledge/20/",
     "description": "Read ToK revision notes, including essay prescribed titles (freemium).",
@@ -4708,6 +4729,26 @@
     "url": "https://tools.qiayanai.com/tools/koreader-highlights-to-anki/",
     "description": "Turn KOReader highlights into Anki cards with notes and page references (free).",
     "section": "Flashcards & Spaced Repetition",
+    "subsection": null
+  },
+  {
+    "name": "100x.study",
+    "url": "https://100x.study",
+    "description": "Practice Digital SAT questions by skill, with explanations and timed tests (freemium).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "SAT"
+  },
+  {
+    "name": "WebSite Locker",
+    "url": "https://websitelocker.app",
+    "description": "Blocks distracting sites with daily limits and logs study time locally (freemium).",
+    "section": "Task, Time & Planning",
+  },
+  {
+    "name": "Stackboard",
+    "url": "https://getstackboard.com",
+    "description": "Organizes class links into spaces and stacks on Chrome's new tab page (freemium).",
+    "section": "Notes & Knowledge Management",
     "subsection": null
   }
 ]
