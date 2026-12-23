@@ -33,7 +33,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 128 |
+| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 129 |
 | <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 414 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 15 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 21 |
@@ -245,8 +245,9 @@ Official and community prep for the big exams and curricula.
 ### SAT
 
 <details open>
-<summary>SAT (11 resources)</summary>
+<summary>SAT (12 resources)</summary>
 
+- **[100x.study](https://100x.study)** - Practice Digital SAT questions by skill, with explanations and timed tests (freemium).
 - **[1600.io](https://1600.io)** - Deep video courses and problem sets for serious SAT scores (paid).
 - **[1600.now](https://1600.now/)** - Practice SAT questions and timed tests with answer explanations (free).
 - **[College Board Bluebook](https://bluebook.collegeboard.org)** - The official app that delivers full-length adaptive practice tests (free).
