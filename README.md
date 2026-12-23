@@ -35,7 +35,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | :-: | --- | :-: |
 | <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 128 |
 | <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 414 |
-| <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 14 |
+| <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 15 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 20 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 14 |
 | <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 13 |
@@ -1012,7 +1012,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 Capture, link, and organize what you learn.
 
 <details open>
-<summary>Notes & Knowledge Management (14 resources)</summary>
+<summary>Notes & Knowledge Management (15 resources)</summary>
 
 - **[Glasp](https://glasp.co)** - Highlight web pages, PDFs, and YouTube videos, then export to Markdown or Notion (freemium).
 - **[Joplin](https://joplinapp.org/)** - Free, open-source markdown notes with sync and encryption (free, open source).
@@ -1027,6 +1027,7 @@ Capture, link, and organize what you learn.
 - **[ORANO](https://oranoai.com)** - Turns saved videos and articles into searchable summaries and plans (freemium).
 - **[RemNote](https://www.remnote.com)** - Notes with built-in spaced-repetition flashcards (freemium).
 - **[Roam Research](https://roamresearch.com)** - Links notes bidirectionally to build a networked knowledge base (paid).
+- **[Stackboard](https://getstackboard.com)** - Organizes class links into spaces and stacks on Chrome's new tab page (freemium).
 - **[Zettlr](https://www.zettlr.com/)** - Open-source Markdown editor built for long academic writing (free).
 
 </details>
