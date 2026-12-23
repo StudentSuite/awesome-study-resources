@@ -34,7 +34,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | Icon | Section | Resources |
 | :-: | --- | :-: |
 | <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 128 |
-| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 413 |
+| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 414 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 15 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 20 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 14 |
@@ -880,10 +880,11 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Art
 
 <details open>
-<summary>Art (10 resources)</summary>
+<summary>Art (11 resources)</summary>
 
 - **[Art UK](https://artuk.org/)** - Free digital access to every public art collection in the UK (free).
 - **[Drawabox](https://drawabox.com)** - Free, exercise-based course for learning drawing fundamentals step by step (free).
+- **[DrawMini](https://drawmini.com)** - Draw in a free browser Paint 11 for people without Windows (free).
 - **[Google Arts & Culture](https://artsandculture.google.com/)** - Explore artworks and virtual museum tours from partner institutions (free).
 - **[Jazza](https://www.youtube.com/@Jazza)** - Fun, accessible drawing and illustration tutorials for beginners (free).
 - **[MoMA Learning](https://www.moma.org/learn/moma_learning/)** - Free essays and glossary explaining modern art movements and artists (free).

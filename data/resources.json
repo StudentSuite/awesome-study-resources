@@ -3206,6 +3206,13 @@
     "subsection": "Art"
   },
   {
+    "name": "DrawMini",
+    "url": "https://drawmini.com",
+    "description": "Draw in a free browser Paint 11 for people without Windows (free).",
+    "section": "By Subject",
+    "subsection": "Art"
+  },
+  {
     "name": "IMSLP",
     "url": "https://imslp.org",
     "description": "Download free public-domain sheet music for nearly any instrument (free).",
