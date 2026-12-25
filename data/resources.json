@@ -1274,6 +1274,13 @@
     "subsection": "Foreign Languages"
   },
   {
+    "name": "By Ear",
+    "url": "https://deoido.recordarpalabras.com/en/",
+    "description": "Practise spelling five words a day from how they sound (free).",
+    "section": "By Subject",
+    "subsection": "Foreign Languages"
+  },
+  {
     "name": "Clozemaster",
     "url": "https://www.clozemaster.com",
     "description": "Builds vocabulary through fill-in-the-blank sentences across 50+ languages (freemium).",
@@ -4321,7 +4328,7 @@
   {
     "name": "WordFlippin SAT vocabulary",
     "url": "https://www.wordflippin.ai/lists/sat-digital",
-    "description": "Digital SAT words with meanings and example sentences, plus flashcards with spaced review (free tier; paid plan for all features).",
+    "description": "Digital SAT words with meanings and example sentences, plus flashcards with spaced review (freemium).",
     "section": "Exam & Curriculum Prep",
     "subsection": "SAT"
   },
@@ -4744,6 +4751,48 @@
     "description": "Organizes class links into spaces and stacks on Chrome's new tab page (freemium).",
     "section": "Notes & Knowledge Management",
     "subsection": null
+  },
+  {
+    "name": "cv.cm Citation Generator",
+    "url": "https://cv.cm/en/citation-generator/",
+    "description": "Format APA, MLA, Chicago, Harvard and IEEE citations in your browser (free).",
+    "section": "Writing, Citations & Reference",
+    "subsection": null
+  },
+  {
+    "name": "eXercise",
+    "url": "https://exerciseslol.com",
+    "description": "Revise Cambridge IGCSE topics with handouts, videos, exercise sheets, and marked past-paper practice (freemium).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "IGCSE"
+  },
+  {
+    "name": "eXercise",
+    "url": "https://exerciseslol.com",
+    "description": "Practise Cambridge A-Level past-paper questions with instant marking, handouts, and video lessons (freemium).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "A-Level"
+  },
+  {
+    "name": "Focus Sprint",
+    "url": "https://zhukovskyi.space/apps/focus-sprint/",
+    "description": "Starts study sessions with five-minute sprints and blocks distracting phone apps (freemium).",
+    "section": "Task, Time & Planning",
+    "subsection": null
+  },
+  {
+    "name": "Lessicon Grade Calculator",
+    "url": "https://lessicon.com/grade-calculator",
+    "description": "Turn a mock mark into a grade using each exam board's published boundaries (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "GCSE"
+  },
+  {
+    "name": "Lessicon Grade Thresholds",
+    "url": "https://lessicon.com/grade-thresholds",
+    "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "IGCSE"
   },
   {
     "name": "SelfMosaic",
