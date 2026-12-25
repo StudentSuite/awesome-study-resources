@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-685-blue)
+![Resources](https://img.shields.io/badge/resources-686-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -38,7 +38,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 15 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 21 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 16 |
-| <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 14 |
+| <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 15 |
 | <span role="img" aria-label="AI and Academic Integrity icon">⚖️</span> | [AI & Academic Integrity](#ai--academic-integrity) | 10 |
 | <span role="img" aria-label="Diagramming and STEM Tools icon">📐</span> | [Diagramming & STEM Tools](#diagramming--stem-tools) | 13 |
 | <span role="img" aria-label="Building Software / Learn to Code icon">💻</span> | [Building Software / Learn to Code](#building-software--learn-to-code) | 20 |
@@ -1107,7 +1107,7 @@ Plan the week, protect the deadlines.
 Draft, cite, and polish papers.
 
 <details open>
-<summary>Writing, Citations & Reference (14 resources)</summary>
+<summary>Writing, Citations & Reference (15 resources)</summary>
 
 - **[cv.cm Citation Generator](https://cv.cm/en/citation-generator/)** - Format APA, MLA, Chicago, Harvard and IEEE citations in your browser (free).
 - **[EasyBib](https://www.easybib.com)** - Citation and bibliography generator, free for MLA (freemium).
@@ -1121,6 +1121,7 @@ Draft, cite, and polish papers.
 - **[Purdue OWL](https://owl.purdue.edu)** - Free reference for writing, grammar, and citation styles (free).
 - **[Quetext](https://www.quetext.com)** - Plagiarism checker with a citation generator, limited free checks (freemium).
 - **[Scite](https://scite.ai/)** - Searches citations to show whether later studies support or contrast a paper (freemium).
+- **[SelfMosaic](https://selfmosaic.app/write)** - Write on a blank page and leave yourself a note (free).
 - **[Yap Voice Typing](https://yapapp.cc/voice-typing-extension)** - Type by voice in any text box, with speech recognized in your browser (free).
 - **[Zotero](https://www.zotero.org)** - Free, open-source reference manager with one-click citations (free).
 

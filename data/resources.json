@@ -4793,5 +4793,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "SelfMosaic",
+    "url": "https://selfmosaic.app/write",
+    "description": "Write on a blank page and leave yourself a note (free).",
+    "section": "Writing, Citations & Reference",
+    "subsection": null
   }
 ]
