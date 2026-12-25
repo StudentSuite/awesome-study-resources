@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-673-blue)
+![Resources](https://img.shields.io/badge/resources-679-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -33,11 +33,11 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 128 |
-| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 413 |
-| <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 14 |
-| <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 20 |
-| <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 15 |
+| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 130 |
+| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 414 |
+| <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 15 |
+| <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 21 |
+| <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 16 |
 | <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 13 |
 | <span role="img" aria-label="AI and Academic Integrity icon">⚖️</span> | [AI & Academic Integrity](#ai--academic-integrity) | 10 |
 | <span role="img" aria-label="Diagramming and STEM Tools icon">📐</span> | [Diagramming & STEM Tools](#diagramming--stem-tools) | 13 |
@@ -245,8 +245,9 @@ Official and community prep for the big exams and curricula.
 ### SAT
 
 <details open>
-<summary>SAT (11 resources)</summary>
+<summary>SAT (13 resources)</summary>
 
+- **[100x.study](https://100x.study)** - Practice Digital SAT questions by skill, with explanations and timed tests (freemium).
 - **[1600.io](https://1600.io)** - Deep video courses and problem sets for serious SAT scores (paid).
 - **[1600.now](https://1600.now/)** - Practice SAT questions and timed tests with answer explanations (free).
 - **[College Board Bluebook](https://bluebook.collegeboard.org)** - The official app that delivers full-length adaptive practice tests (free).
@@ -258,6 +259,7 @@ Official and community prep for the big exams and curricula.
 - **[PrepScholar](https://www.prepscholar.com/sat-test-prep/)** - Free study guides, score strategies, and section-by-section practice for the SAT (free).
 - **[The Princeton Review SAT](https://www.princetonreview.com/college/free-digitalsat-practice-test)** - Take a full-length Digital SAT practice test with a score report (freemium).
 - **[UWorld SAT](https://collegeprep.uworld.com/sat/)** - Large question bank with detailed explanations (paid).
+- **[WordFlippin SAT vocabulary](https://www.wordflippin.ai/lists/sat-digital)** - Digital SAT words with meanings and example sentences, plus flashcards with spaced review (freemium).
 
 </details>
 
@@ -880,10 +882,11 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Art
 
 <details open>
-<summary>Art (10 resources)</summary>
+<summary>Art (11 resources)</summary>
 
 - **[Art UK](https://artuk.org/)** - Free digital access to every public art collection in the UK (free).
 - **[Drawabox](https://drawabox.com)** - Free, exercise-based course for learning drawing fundamentals step by step (free).
+- **[DrawMini](https://drawmini.com)** - Draw in a free browser Paint 11 for people without Windows (free).
 - **[Google Arts & Culture](https://artsandculture.google.com/)** - Explore artworks and virtual museum tours from partner institutions (free).
 - **[Jazza](https://www.youtube.com/@Jazza)** - Fun, accessible drawing and illustration tutorials for beginners (free).
 - **[MoMA Learning](https://www.moma.org/learn/moma_learning/)** - Free essays and glossary explaining modern art movements and artists (free).
@@ -1011,7 +1014,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 Capture, link, and organize what you learn.
 
 <details open>
-<summary>Notes & Knowledge Management (14 resources)</summary>
+<summary>Notes & Knowledge Management (15 resources)</summary>
 
 - **[Glasp](https://glasp.co)** - Highlight web pages, PDFs, and YouTube videos, then export to Markdown or Notion (freemium).
 - **[Joplin](https://joplinapp.org/)** - Free, open-source markdown notes with sync and encryption (free, open source).
@@ -1026,6 +1029,7 @@ Capture, link, and organize what you learn.
 - **[ORANO](https://oranoai.com)** - Turns saved videos and articles into searchable summaries and plans (freemium).
 - **[RemNote](https://www.remnote.com)** - Notes with built-in spaced-repetition flashcards (freemium).
 - **[Roam Research](https://roamresearch.com)** - Links notes bidirectionally to build a networked knowledge base (paid).
+- **[Stackboard](https://getstackboard.com)** - Organizes class links into spaces and stacks on Chrome's new tab page (freemium).
 - **[Zettlr](https://www.zettlr.com/)** - Open-source Markdown editor built for long academic writing (free).
 
 </details>
@@ -1037,11 +1041,12 @@ Capture, link, and organize what you learn.
 Remember more with less rereading.
 
 <details open>
-<summary>Flashcards & Spaced Repetition (20 resources)</summary>
+<summary>Flashcards & Spaced Repetition (21 resources)</summary>
 
 - **[Anki](https://apps.ankiweb.net)** - Free, open-source spaced-repetition flashcards with huge shared decks (free).
 - **[Brainscape](https://www.brainscape.com)** - Confidence-based repetition flashcards (freemium).
 - **[BrioVocab](https://briovocab.com/)** - Practice French vocabulary with spaced repetition, spelling, and pronunciation (freemium).
+- **[Conspecto](https://conspecto.org)** - Turn notes, PDFs, or lectures into interactive lessons with FSRS reviews (freemium).
 - **[LearnClash](https://learnclash.com)** - Duel friends on any topic, with explanations after each answer (freemium).
 - **[Major Dictionary](https://majordictionary.com/major-system)** - Memorize numbers with a Major System chart and Anki decks (free).
 - **[Memly](https://memly.ai/en)** - Turn PDFs, slides, and YouTube videos into AI flashcards with spaced-repetition reviews (freemium).
@@ -1069,7 +1074,7 @@ Remember more with less rereading.
 Plan the week, protect the deadlines.
 
 <details open>
-<summary>Task, Time & Planning (15 resources)</summary>
+<summary>Task, Time & Planning (16 resources)</summary>
 
 - **[CalcAttendance](https://calcattendance.com/)** - See how many classes you can safely miss (free).
 - **[Dopastep](https://dopastep.com/)** - Splits a task into small steps with synced focus and break cycles (freemium).
@@ -1086,6 +1091,7 @@ Plan the week, protect the deadlines.
 - **[TickTick](https://ticktick.com)** - Tasks, calendar, and a built-in Pomodoro timer (freemium).
 - **[Todoist](https://todoist.com)** - Cross-platform task manager with natural-language dates (freemium).
 - **[Toggl Track](https://toggl.com/track/)** - Track study time across devices with simple reports (freemium).
+- **[WebSite Locker](https://websitelocker.app)** - Blocks distracting sites with daily limits and logs study time locally (freemium).
 
 </details>
 
