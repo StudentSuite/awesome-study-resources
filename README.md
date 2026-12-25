@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-685-blue)
+![Resources](https://img.shields.io/badge/resources-688-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 134 |
+| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 137 |
 | <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 415 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 15 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 21 |
@@ -133,11 +133,12 @@ Official and community prep for the big exams and curricula.
 ### CAS
 
 <details open>
-<summary>CAS (11 resources)</summary>
+<summary>CAS (12 resources)</summary>
 
 - **[CollegeVine](https://blog.collegevine.com/guide-to-ib-cas)** - Free guide to CAS strands, hours, and the reflection process (free).
 - **[DoSomething](https://www.dosomething.org/)** - Find youth service actions to log as CAS service hours (free).
 - **[IB Creativity, Activity, Service](https://ibo.org/programmes/diploma-programme/curriculum/dp-core/creativity-activity-and-service/)** - The IB's official overview of CAS and its seven learning outcomes (free).
+- **[IB Doctor](https://ibdoctor.co.uk/resources/cas)** - Explains CAS requirements, the seven learning outcomes, the project, and reflections (free).
 - **[Idealist](https://www.idealist.org)** - Find local volunteering opportunities for CAS service hours (free).
 - **[Lanterna Education](https://lanterna.com/resources/the-basics-of-ib-cas)** - Free guide to CAS experiences, the project, and reflections (free).
 - **[Nail IB](https://nailib.com/blog/ib-cas-hours-ideas)** - Free list of CAS hours ideas across the Creativity, Activity, and Service strands (free).
@@ -152,11 +153,12 @@ Official and community prep for the big exams and curricula.
 ### Extended Essay
 
 <details open>
-<summary>Extended Essay (10 resources)</summary>
+<summary>Extended Essay (11 resources)</summary>
 
 - **[Clastify](https://www.clastify.com/knowledge-hub/post/ib-extended-essay-guide)** - Searchable bank of grade-A Extended Essay exemplars across subjects (freemium).
 - **[CollegeVine](https://blog.collegevine.com/ib-extended-essay-topic)** - Free guide to choosing and narrowing an IB Extended Essay topic (free).
 - **[Extended Essay Planner](https://aldevere.com/tools/extended-essay-planner/)** - Free tool that turns a vague EE idea into a focused research question (free).
+- **[IB Doctor](https://ibdoctor.co.uk/resources/ee)** - Covers Extended Essay topics, research questions, structure, and criteria under both guides (free).
 - **[IB Extended Essay](https://ibo.org/programmes/diploma-programme/curriculum/dp-core/extended-essay/)** - The IB's official overview of the Extended Essay requirements and process (free).
 - **[Lanterna Education](https://lanterna.com/resources/ib-extended-essay-ee-guide)** - Free guide to choosing a topic and structuring an Extended Essay (free).
 - **[Lanterna EE Topic Planner](https://lanterna.com/resources/ee-topic-planner-2026)** - Brainstorm interests and shape a research question with a planner (free).
@@ -270,9 +272,10 @@ Official and community prep for the big exams and curricula.
 ### Theory of Knowledge
 
 <details open>
-<summary>Theory of Knowledge (10 resources)</summary>
+<summary>Theory of Knowledge (11 resources)</summary>
 
 - **[Clastify](https://www.clastify.com/tok)** - Searchable bank of grade-A TOK essay and exhibition exemplars (freemium).
+- **[IB Doctor](https://ibdoctor.co.uk/resources/tok)** - Explains the prescribed essay titles, how the essay is marked, and diploma points (free).
 - **[IB Theory of Knowledge](https://ibo.org/programmes/diploma-programme/curriculum/dp-core/theory-of-knowledge/)** - The IB's official overview of the TOK course, essay, and exhibition (free).
 - **[Lanterna Education](https://lanterna.com/resources/master-ib-tok-guide)** - Free guide to TOK's exhibition, essay, and areas of knowledge (free).
 - **[Nail IB](https://nailib.com/ib-resources/theory-of-knowledge)** - Free videos and notes covering TOK knowledge questions and themes (free).
