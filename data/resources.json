@@ -4793,5 +4793,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "SeqChem",
+    "url": "https://seqandchem.com",
+    "description": "Convert chemical formats, view structures and calculate molecular weights in the browser (free).",
+    "section": "Diagramming & STEM Tools",
+    "subsection": null
   }
 ]
