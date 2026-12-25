@@ -259,7 +259,7 @@ Official and community prep for the big exams and curricula.
 - **[PrepScholar](https://www.prepscholar.com/sat-test-prep/)** - Free study guides, score strategies, and section-by-section practice for the SAT (free).
 - **[The Princeton Review SAT](https://www.princetonreview.com/college/free-digitalsat-practice-test)** - Take a full-length Digital SAT practice test with a score report (freemium).
 - **[UWorld SAT](https://collegeprep.uworld.com/sat/)** - Large question bank with detailed explanations (paid).
-- **[WordFlippin SAT vocabulary](https://www.wordflippin.ai/lists/sat-digital)** - Digital SAT words with meanings and example sentences, plus flashcards with spaced review (free tier; paid plan for all features).
+- **[WordFlippin SAT vocabulary](https://www.wordflippin.ai/lists/sat-digital)** - Digital SAT words with meanings and example sentences, plus flashcards with spaced review (freemium).
 
 </details>
 
