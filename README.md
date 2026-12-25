@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-673-blue)
+![Resources](https://img.shields.io/badge/resources-679-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -33,12 +33,12 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 129 |
+| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 130 |
 | <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 414 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 15 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 21 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 15 |
-| <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 13 |
+| <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 14 |
 | <span role="img" aria-label="AI and Academic Integrity icon">⚖️</span> | [AI & Academic Integrity](#ai--academic-integrity) | 10 |
 | <span role="img" aria-label="Diagramming and STEM Tools icon">📐</span> | [Diagramming & STEM Tools](#diagramming--stem-tools) | 13 |
 | <span role="img" aria-label="Building Software / Learn to Code icon">💻</span> | [Building Software / Learn to Code](#building-software--learn-to-code) | 20 |
@@ -245,7 +245,7 @@ Official and community prep for the big exams and curricula.
 ### SAT
 
 <details open>
-<summary>SAT (12 resources)</summary>
+<summary>SAT (13 resources)</summary>
 
 - **[100x.study](https://100x.study)** - Practice Digital SAT questions by skill, with explanations and timed tests (freemium).
 - **[1600.io](https://1600.io)** - Deep video courses and problem sets for serious SAT scores (paid).
@@ -259,6 +259,7 @@ Official and community prep for the big exams and curricula.
 - **[PrepScholar](https://www.prepscholar.com/sat-test-prep/)** - Free study guides, score strategies, and section-by-section practice for the SAT (free).
 - **[The Princeton Review SAT](https://www.princetonreview.com/college/free-digitalsat-practice-test)** - Take a full-length Digital SAT practice test with a score report (freemium).
 - **[UWorld SAT](https://collegeprep.uworld.com/sat/)** - Large question bank with detailed explanations (paid).
+- **[WordFlippin SAT vocabulary](https://www.wordflippin.ai/lists/sat-digital)** - Digital SAT words with meanings and example sentences, plus flashcards with spaced review (free tier; paid plan for all features).
 
 </details>
 
@@ -1100,7 +1101,7 @@ Plan the week, protect the deadlines.
 Draft, cite, and polish papers.
 
 <details open>
-<summary>Writing, Citations & Reference (13 resources)</summary>
+<summary>Writing, Citations & Reference (14 resources)</summary>
 
 - **[EasyBib](https://www.easybib.com)** - Citation and bibliography generator, free for MLA (freemium).
 - **[Grammarly](https://www.grammarly.com)** - Grammar and clarity suggestions as you write (freemium).
@@ -1113,6 +1114,7 @@ Draft, cite, and polish papers.
 - **[Purdue OWL](https://owl.purdue.edu)** - Free reference for writing, grammar, and citation styles (free).
 - **[Quetext](https://www.quetext.com)** - Plagiarism checker with a citation generator, limited free checks (freemium).
 - **[Scite](https://scite.ai/)** - Searches citations to show whether later studies support or contrast a paper (freemium).
+- **[SelfMosaic](https://selfmosaic.app/write)** - Write on a blank page and leave yourself a note (free).
 - **[Yap Voice Typing](https://yapapp.cc/voice-typing-extension)** - Type by voice in any text box, with speech recognized in your browser (free).
 - **[Zotero](https://www.zotero.org)** - Free, open-source reference manager with one-click citations (free).
 

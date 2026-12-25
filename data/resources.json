@@ -4736,12 +4736,20 @@
     "url": "https://websitelocker.app",
     "description": "Blocks distracting sites with daily limits and logs study time locally (freemium).",
     "section": "Task, Time & Planning",
+    "subsection": null
   },
   {
     "name": "Stackboard",
     "url": "https://getstackboard.com",
     "description": "Organizes class links into spaces and stacks on Chrome's new tab page (freemium).",
     "section": "Notes & Knowledge Management",
+    "subsection": null
+  },
+  {
+    "name": "SelfMosaic",
+    "url": "https://selfmosaic.app/write",
+    "description": "Write on a blank page and leave yourself a note (free).",
+    "section": "Writing, Citations & Reference",
     "subsection": null
   }
 ]
