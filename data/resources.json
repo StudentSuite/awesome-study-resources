@@ -4751,5 +4751,19 @@
     "description": "Organizes class links into spaces and stacks on Chrome's new tab page (freemium).",
     "section": "Notes & Knowledge Management",
     "subsection": null
+  },
+  {
+    "name": "Lessicon Grade Calculator",
+    "url": "https://lessicon.com/grade-calculator",
+    "description": "Turn a mock mark into a grade using each exam board's published boundaries (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "GCSE"
+  },
+  {
+    "name": "Lessicon Grade Thresholds",
+    "url": "https://lessicon.com/grade-thresholds",
+    "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "IGCSE"
   }
 ]
