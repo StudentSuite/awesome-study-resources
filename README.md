@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-673-blue)
+![Resources](https://img.shields.io/badge/resources-680-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 129 |
+| <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 132 |
 | <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 414 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 15 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 21 |
@@ -169,11 +169,12 @@ Official and community prep for the big exams and curricula.
 ### GCSE
 
 <details open>
-<summary>GCSE (10 resources)</summary>
+<summary>GCSE (11 resources)</summary>
 
 - **[AQA](https://www.aqa.org.uk)** - Find official GCSE specifications, past papers, and mark schemes (free).
 - **[BBC Bitesize](https://www.bbc.co.uk/bitesize)** - Free curriculum-aligned revision across every core GCSE subject (free).
 - **[Cognito](https://cognito.org/)** - Free video lessons, notes, and past papers for GCSE maths and science (free).
+- **[Lessicon Grade Calculator](https://lessicon.com/grade-calculator)** - Turn a mock mark into a grade using each exam board's published boundaries (free).
 - **[Mr Bruff](https://www.youtube.com/@mrbruff)** - Free video walkthroughs for GCSE English Language and Literature (free).
 - **[Oak National Academy](https://www.thenational.academy)** - Free, government-backed GCSE lessons and revision across every exam board (free).
 - **[Physics & Maths Tutor](https://www.physicsandmathstutor.com)** - Free past papers, mark schemes, and revision notes across GCSE subjects (free).
@@ -206,13 +207,14 @@ Official and community prep for the big exams and curricula.
 ### IGCSE
 
 <details open>
-<summary>IGCSE (12 resources)</summary>
+<summary>IGCSE (13 resources)</summary>
 
 - **[Cambridge IGCSE](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/cambridge-igcse/)** - Find official IGCSE syllabuses, past papers, and examiner reports (free).
 - **[CIE Notes](https://www.cienotes.com)** - Free Cambridge IGCSE and A-Level notes and past papers (free).
 - **[CtrlAltRevise Pseudocode Practice](https://www.ctrlaltrevise.com/pseudocode-practice)** - Practise 0478/0984 pseudocode with original exercises and answers (free).
 - **[Easy IGCSE](https://easyigcse.com)** - Revise Edexcel and Cambridge IGCSE with spec-mapped notes, quizzes, and 3D diagrams (free).
 - **[GCE Guide](https://gceguide.com)** - Searchable archive of Cambridge past papers and mark schemes (free).
+- **[Lessicon Grade Thresholds](https://lessicon.com/grade-thresholds)** - Look up what grade a past paper mark got, by Cambridge syllabus and session (free).
 - **[PapaCambridge](https://pastpapers.papacambridge.com/)** - Download Cambridge IGCSE past papers, topical questions, and mark schemes (freemium).
 - **[Past Papers Academy](https://pastpapersacademy.com/)** - Free Cambridge IGCSE past papers, topical questions, and revision notes (free).
 - **[Physics & Maths Tutor](https://www.physicsandmathstutor.com)** - Free past papers, mark schemes, and notes across subjects (free).
@@ -245,7 +247,7 @@ Official and community prep for the big exams and curricula.
 ### SAT
 
 <details open>
-<summary>SAT (12 resources)</summary>
+<summary>SAT (13 resources)</summary>
 
 - **[100x.study](https://100x.study)** - Practice Digital SAT questions by skill, with explanations and timed tests (freemium).
 - **[1600.io](https://1600.io)** - Deep video courses and problem sets for serious SAT scores (paid).
@@ -259,6 +261,7 @@ Official and community prep for the big exams and curricula.
 - **[PrepScholar](https://www.prepscholar.com/sat-test-prep/)** - Free study guides, score strategies, and section-by-section practice for the SAT (free).
 - **[The Princeton Review SAT](https://www.princetonreview.com/college/free-digitalsat-practice-test)** - Take a full-length Digital SAT practice test with a score report (freemium).
 - **[UWorld SAT](https://collegeprep.uworld.com/sat/)** - Large question bank with detailed explanations (paid).
+- **[WordFlippin SAT vocabulary](https://www.wordflippin.ai/lists/sat-digital)** - Digital SAT words with meanings and example sentences, plus flashcards with spaced review (freemium).
 
 </details>
 
