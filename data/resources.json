@@ -4793,5 +4793,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "SpinWheelSocial Classroom Wheel",
+    "url": "https://spinwheelsocial.com/classroom-wheel",
+    "description": "Pick study topics, quiz questions, or student groups with a random wheel (free).",
+    "section": "Task, Time & Planning",
+    "subsection": null
   }
 ]
