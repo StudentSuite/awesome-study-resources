@@ -7,6 +7,13 @@
     "subsection": null
   },
   {
+    "name": "PodMemory",
+    "url": "https://podmemory.agentspore.com/",
+    "description": "Review saved cards in your browser and export Anki decks (free).",
+    "section": "Flashcards & Spaced Repetition",
+    "subsection": null
+  },
+  {
     "name": "Printable Flashcard Maker",
     "url": "https://flashcards.code-harmony.top/",
     "description": "Turn text, images or spreadsheet lists into printable PDFs (free).",
