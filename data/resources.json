@@ -4793,5 +4793,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "TwoCaptions",
+    "url": "https://twocaptions.com/",
+    "description": "Learn languages with dual subtitles on YouTube and Netflix (freemium).",
+    "section": "By Subject",
+    "subsection": "Foreign Languages"
   }
 ]
