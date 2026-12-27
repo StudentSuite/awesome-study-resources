@@ -4793,5 +4793,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "Smartest Country Games",
+    "url": "https://smartestcountrygames.com/",
+    "description": "Test world geography, flags, capitals, and borders in daily trivia duels (free).",
+    "section": "By Subject",
+    "subsection": "Geography"
   }
 ]
