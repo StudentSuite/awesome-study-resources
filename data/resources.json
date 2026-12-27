@@ -4793,5 +4793,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "English Coach",
+    "url": "https://mantienglish.amplify.app/",
+    "description": "Practise English lessons, conversations and AI-graded speaking exams for Spanish speakers (free).",
+    "section": "By Subject",
+    "subsection": "Foreign Languages"
   }
 ]
