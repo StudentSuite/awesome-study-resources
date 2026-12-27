@@ -4793,5 +4793,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "GradeCalculator.top",
+    "url": "https://gradecalculator.top/final-grade-calculator",
+    "description": "Calculate weighted course averages, required final exam scores, and GPA (free).",
+    "section": "By Subject",
+    "subsection": "Mathematics"
   }
 ]
