@@ -4793,5 +4793,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "ScholarCalc",
+    "url": "https://scholarcalc.com/",
+    "description": "Calculate sample size, t tests, ANOVA, correlation and other statistics, with APA 7 reporting sentences (free).",
+    "section": "By Subject",
+    "subsection": "Statistics"
   }
 ]
