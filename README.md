@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-685-blue)
+![Resources](https://img.shields.io/badge/resources-686-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -34,7 +34,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | Icon | Section | Resources |
 | :-: | --- | :-: |
 | <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 134 |
-| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 415 |
+| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 416 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 15 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 21 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 16 |
@@ -317,12 +317,13 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Statistics
 
 <details open>
-<summary>Statistics (11 resources)</summary>
+<summary>Statistics (12 resources)</summary>
 
 - **[Crash Course Statistics](https://thecrashcourse.com/topic/statistics/)** - A 44-episode video series covering statistics from basics to modeling (free).
 - **[Khan Academy Statistics and Probability](https://www.khanacademy.org/math/statistics-probability)** - Free lessons and practice across statistics and probability (free).
 - **[Online Statistics Education](https://onlinestatbook.com)** - Read a free interactive statistics textbook with simulations.
 - **[OpenIntro Statistics](https://www.openintro.org/book/os/)** - Free, open-source statistics textbook used by universities worldwide (free).
+- **[ScholarCalc](https://scholarcalc.com/)** - Calculate sample size, t tests, ANOVA, correlation and other statistics, with APA 7 reporting sentences (free).
 - **[Seeing Theory](https://seeing-theory.brown.edu/)** - Interactive visualisations of probability, distributions, and hypothesis tests (free).
 - **[Stat Trek](https://stattrek.com)** - Free tutorials, calculators, and video lessons for AP Statistics (free).
 - **[Statistics Calculator](https://nutilz.com/statistics-calculator)** - Free calculator for mean, median, mode, standard deviation, and quartiles (free).
