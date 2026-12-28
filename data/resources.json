@@ -4793,5 +4793,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "WowStudents",
+    "url": "https://wowstudents.com/",
+    "description": "Study with FSRS-5 flashcards, diagram quizzes, PDF-to-cards, and OpenStax guides (free).",
+    "section": "Flashcards & Spaced Repetition",
+    "subsection": null
   }
 ]
