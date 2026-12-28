@@ -4796,9 +4796,9 @@
   },
   {
     "name": "SelfMosaic",
-    "url": "https://selfmosaic.app/write",
-    "description": "Write on a blank page and leave yourself a note (free).",
-    "section": "Writing, Citations & Reference",
+    "url": "https://selfmosaic.app/",
+    "description": "Fit study time around classes and other plans (freemium).",
+    "section": "Task, Time & Planning",
     "subsection": null
   }
 ]
