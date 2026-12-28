@@ -4793,5 +4793,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "Panawe Lecture to Study Notes",
+    "url": "https://panawe.com/en/tools/lecture-to-study-notes",
+    "description": "Turn a recorded class into notes linked to the minute, first 10 minutes per file (freemium).",
+    "section": "Notes & Knowledge Management",
+    "subsection": null
   }
 ]
