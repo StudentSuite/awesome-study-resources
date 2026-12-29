@@ -245,6 +245,13 @@
     "subsection": "CAS"
   },
   {
+    "name": "IB Doctor",
+    "url": "https://ibdoctor.co.uk/resources/cas",
+    "description": "Explains CAS requirements, the seven learning outcomes, the project, and reflections (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "CAS"
+  },
+  {
     "name": "Nail IB",
     "url": "https://nailib.com/blog/ib-cas-hours-ideas",
     "description": "Free list of CAS hours ideas across the Creativity, Activity, and Service strands (free).",
@@ -283,6 +290,13 @@
     "name": "Lanterna Education",
     "url": "https://lanterna.com/resources/ib-extended-essay-ee-guide",
     "description": "Free guide to choosing a topic and structuring an Extended Essay (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "Extended Essay"
+  },
+  {
+    "name": "IB Doctor",
+    "url": "https://ibdoctor.co.uk/resources/ee",
+    "description": "Covers Extended Essay topics, research questions, structure, and criteria under both guides (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "Extended Essay"
   },
@@ -3752,6 +3766,13 @@
     "subsection": "Theory of Knowledge"
   },
   {
+    "name": "IB Doctor",
+    "url": "https://ibdoctor.co.uk/resources/tok",
+    "description": "Explains the prescribed essay titles, how the essay is marked, and diploma points (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "Theory of Knowledge"
+  },
+  {
     "name": "College Board SAT Suite",
     "url": "https://satsuite.collegeboard.org/sat",
     "description": "The official overview, dates, registration, and score info for the SAT (free).",
@@ -4625,6 +4646,13 @@
     "description": "Writes prompts for ChatGPT, Claude, Gemini and other AI tools, 10 free daily (freemium).",
     "section": "Writing, Citations & Reference",
     "subsection": null
+  },
+  {
+    "name": "Sidechair Courses",
+    "url": "https://sidechair.io/courses/",
+    "description": "Play 3D lessons on electricity, circuits and flight (free).",
+    "section": "By Subject",
+    "subsection": "Physics"
   },
   {
     "name": "Space Simulator Online",
