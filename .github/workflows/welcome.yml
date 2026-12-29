@@ -27,8 +27,8 @@ jobs:
             for how this list is maintained.
           pr_message: >
             Thanks for your first PR! Add one record per resource to
-            `data/resources.json`, then regenerate `README.md` with
-            `node scripts/generate-readme.mjs`; do not edit `README.md` by hand.
+            `data/resources.json` and commit that file only; `README.md` is
+            rebuilt after the merge.
             Follow the
             [Entry format section of CONTRIBUTING.md](https://github.com/StudentSuite/awesome-study-resources/blob/main/CONTRIBUTING.md#entry-format)
             and run the four local checks listed in

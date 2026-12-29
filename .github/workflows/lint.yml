@@ -35,10 +35,10 @@ jobs:
       # data/resources.json is the source of truth; validate it before anything
       # that depends on it (the generator, then the checks below).
       - run: node scripts/validate-resources.mjs
-      # Fails if README.md doesn't match what data/resources.json generates,
-      # i.e. someone edited README.md by hand instead of the data file, or
-      # forgot to run the generator after editing data/resources.json.
-      - run: node scripts/generate-readme.mjs --check
+      # Contributors edit data/resources.json only. Build README.md here, in the
+      # CI workspace, so the checks below run against what main will publish.
+      # regenerate-readme.yml commits the real file after the merge.
+      - run: node scripts/generate-readme.mjs
       # Safety net on the generated output: still enforced even though the
       # generator should always produce entries that pass these on its own.
       - run: node scripts/check-list-format.mjs

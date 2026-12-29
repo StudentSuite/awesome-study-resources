@@ -65,7 +65,7 @@ Editors can flag a missing field or an `http://` URL while you type: `data/resou
 
 The schema is an editor aid only; `scripts/validate-resources.mjs` remains the CI gate, and a unit test keeps the two in step.
 
-After editing `data/resources.json`, run `node scripts/generate-readme.mjs` to regenerate README.md (see [CI checks](#ci-checks) below) and commit both files.
+Commit `data/resources.json` only. README.md is rebuilt automatically after your pull request merges, which keeps open pull requests from conflicting with each other.
 
 ---
 
@@ -92,7 +92,7 @@ If nothing fits, open an issue first to discuss a new section before adding one.
 ## Submitting
 
 1. Fork the repo, add your record(s) to `data/resources.json` (see [Entry format](#entry-format) above), anywhere in the array; you don't need to place it alphabetically yourself.
-2. Run `node scripts/generate-readme.mjs` to regenerate README.md, and commit both files.
+2. Commit `data/resources.json` only; README.md is rebuilt after the merge.
 3. Open a PR titled `Add resource: Name`.
 4. In the PR description, link the resource and say in one sentence why it helps students.
 
@@ -100,7 +100,7 @@ If you maintain, work on, or are paid by the resource you're adding, say so in t
 
 The generator sorts every list alphabetically (case-insensitive) by entry name, so you don't need to find the right alphabetical position by hand, just run it after editing the data file.
 
-If your PR removes an entry (dead link, discontinued service, no longer meets the Quality Standards), delete its record from `data/resources.json`, regenerate README.md, and add a one-line note under CHANGELOG.md's `Unreleased > Removed` section saying what was removed and why.
+If your PR removes an entry (dead link, discontinued service, no longer meets the Quality Standards), delete its record from `data/resources.json` and add a one-line note under CHANGELOG.md's `Unreleased > Removed` section saying what was removed and why.
 
 If your PR only *adds* one or a few entries (the common case), don't touch CHANGELOG.md yourself. A maintainer batches recent additions into a single `Unreleased > Added` line every so often, roughly every 15-20 merged additions or whenever a round of content issues closes together, the way the existing `### Added` entries above already do (e.g. "One vetted entry to each of 15 thin `By Subject` subsections, closing #184, ..."). This keeps a single logical change from being split across two PRs. Reserve a CHANGELOG edit in your own PR for what an entry-level bullet can't cover later: a new section or subsection, or a removal (see above).
 
@@ -126,14 +126,14 @@ README.md is generated from `data/resources.json`; there's nothing there to hand
 
 ```sh
 node scripts/validate-resources.mjs
-node scripts/generate-readme.mjs --check
+node scripts/generate-readme.mjs
 node scripts/check-list-format.mjs
 node scripts/update-counts.mjs --check
 node scripts/check-issue-form.mjs
 ```
 
 - `scripts/validate-resources.mjs` checks `data/resources.json` itself: every record has a non-empty `name`, `url`, `description`, and `section`; `url` starts with `https://`; `subsection` is a non-empty string or `null`; and no two records share the same `section` + `subsection` + `name`.
-- `scripts/generate-readme.mjs --check` fails if README.md doesn't match what `data/resources.json` currently generates, i.e. you edited README.md by hand instead of the data file, or forgot to regenerate after editing the data file. Fix it with `node scripts/generate-readme.mjs` (no `--check`), which rewrites README.md in place.
+- `scripts/generate-readme.mjs` builds README.md from the data. Pull request checks run it before the checks below, so to preview them locally run it first, then discard the README change with `git checkout README.md`.
 - `scripts/check-list-format.mjs` runs on the generated README.md as a safety net: it verifies the entry format, alphabetical order, that the Table of Contents matches the section headings, that descriptions don't use marketing adjectives ("amazing," "powerful," and similar; see the `BANNED_ADJECTIVES` list in the script), that a trailing pricing parenthetical is one of `ALLOWED_PRICING_TAGS` (`free`, `freemium`, `paid`, `free, open source`), that a description doesn't open with "Free" when it is tagged `(freemium)` or `(paid)`, and that the "Where it goes" list above stays in sync with README's section headings (same names, same order). The generator should always produce output that passes this, so a failure here on a generated README usually means a bug in the generator or the template, worth flagging.
 - `scripts/check-issue-form.mjs` fails if the section dropdown in `.github/ISSUE_TEMPLATE/resource_suggestion.yml` doesn't list the same sections as the README, in the same order (plus the one extra "Not sure / none of these fit" option).
 - `scripts/update-counts.mjs --check` fails if the header badges (`resources-N`, `sections-N`) or the per-section Table of Contents counts are out of date. These are also computed by the generator, so this is a second safety net rather than something you need to run separately in normal use.
