@@ -1,0 +1,46 @@
+name: Regenerate README
+
+# data/resources.json is the source of truth. Pull requests do not commit
+# README.md, so it is rebuilt here after a merge (see issue #461).
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - data/resources.json
+      - scripts/generate-readme.mjs
+      - scripts/readme-template.mjs
+  workflow_dispatch:
+
+# One run at a time, so two quick merges cannot push over each other.
+concurrency:
+  group: regenerate-readme
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      # Take the branch tip, not the commit that triggered the run.
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 20
+      - run: node scripts/generate-readme.mjs
+      - run: node scripts/generate-readme.mjs --check
+      - run: node scripts/update-counts.mjs --check
+      - name: Commit README.md if it changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: regenerate README from data/resources.json" README.md
+          git push origin main
