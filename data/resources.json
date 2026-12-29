@@ -238,6 +238,13 @@
     "subsection": "CAS"
   },
   {
+    "name": "IB Doctor",
+    "url": "https://ibdoctor.co.uk/resources/cas",
+    "description": "Explains CAS requirements, the seven learning outcomes, the project, and reflections (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "CAS"
+  },
+  {
     "name": "Nail IB",
     "url": "https://nailib.com/blog/ib-cas-hours-ideas",
     "description": "Free list of CAS hours ideas across the Creativity, Activity, and Service strands (free).",
@@ -276,6 +283,13 @@
     "name": "Lanterna Education",
     "url": "https://lanterna.com/resources/ib-extended-essay-ee-guide",
     "description": "Free guide to choosing a topic and structuring an Extended Essay (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "Extended Essay"
+  },
+  {
+    "name": "IB Doctor",
+    "url": "https://ibdoctor.co.uk/resources/ee",
+    "description": "Covers Extended Essay topics, research questions, structure, and criteria under both guides (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "Extended Essay"
   },
@@ -3741,6 +3755,13 @@
     "name": "Lanterna Education",
     "url": "https://lanterna.com/resources/master-ib-tok-guide",
     "description": "Free guide to TOK's exhibition, essay, and areas of knowledge (free).",
+    "section": "Exam & Curriculum Prep",
+    "subsection": "Theory of Knowledge"
+  },
+  {
+    "name": "IB Doctor",
+    "url": "https://ibdoctor.co.uk/resources/tok",
+    "description": "Explains the prescribed essay titles, how the essay is marked, and diploma points (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "Theory of Knowledge"
   },
