@@ -358,7 +358,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Physics
 
 <details open>
-<summary>Physics (14 resources)</summary>
+<summary>Physics (15 resources)</summary>
 
 - **[Flipping Physics](https://www.flippingphysics.com)** - Free video lessons aligned to AP and intro physics (free).
 - **[HyperPhysics](https://hyperphysics.gsu.edu/hbase/index.html)** - Free concept map linking every core physics topic (free).
@@ -371,6 +371,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 - **[Physics LibreTexts](https://phys.libretexts.org)** - Read open-access physics textbooks from mechanics to quantum (free).
 - **[Sandbox Physics](https://sandboxphysics.com/)** - Explore physics through interactive browser experiments (free).
 - **[Scivra](https://www.scivra.com/)** - Run interactive 3D science labs for high school in the browser (freemium).
+- **[Sidechair Courses](https://sidechair.io/courses/)** - Play 3D lessons on electricity, circuits and flight (free).
 - **[Space Simulator Online](https://spacesimulator.online/)** - Explore the Solar System, star sizes and galaxies in 3D (free).
 - **[The Feynman Lectures on Physics](https://www.feynmanlectures.caltech.edu)** - The classic lectures, free to read online (free).
 - **[The Physics Classroom](https://www.physicsclassroom.com/)** - Learn forces, motion, waves, and electricity with tutorials and practice (freemium).
