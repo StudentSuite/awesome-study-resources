@@ -4828,5 +4828,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "GateTrack",
+    "url": "https://gatetrack.pages.dev/",
+    "description": "Local-first GATE study planner with adaptive timetable, FSRS-6 revision, Study Clock, and PYQ tracker (free, open-source).",
+    "section": "Task, Time & Planning",
+    "subsection": null
   }
 ]
