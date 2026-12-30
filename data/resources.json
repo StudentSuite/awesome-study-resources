@@ -4828,5 +4828,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "LetsFlash",
+    "url": "https://letsflash.org",
+    "description": "Answer flashcards out loud and have spoken answers graded hands-free (free).",
+    "section": "Flashcards & Spaced Repetition",
+    "subsection": null
   }
 ]
