@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-688-blue)
+![Resources](https://img.shields.io/badge/resources-691-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -34,7 +34,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | Icon | Section | Resources |
 | :-: | --- | :-: |
 | <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 137 |
-| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 415 |
+| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 417 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 15 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 22 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 16 |
@@ -299,7 +299,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Mathematics
 
 <details open>
-<summary>Mathematics (13 resources)</summary>
+<summary>Mathematics (14 resources)</summary>
 
 - **[3Blue1Brown](https://www.3blue1brown.com)** - Visual, intuition-first explanations of hard math ideas (free).
 - **[Art of Problem Solving](https://artofproblemsolving.com/)** - Practice competition and advanced math with adaptive problems, a wiki, and forums (freemium).
@@ -309,6 +309,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 - **[Derivative Calculator AI](https://derivativecalculatorai.com/)** - Solve derivatives, integrals and limits step by step, with answer checking (free).
 - **[Desmos](https://www.desmos.com)** - Free graphing and geometry calculators for exploring functions (free).
 - **[GeoGebra](https://www.geogebra.org)** - Graph functions and explore geometry with interactive tools (free).
+- **[GraphingPilot](https://graphingpilot.com/)** - Plot functions, inequalities, and polar and parametric graphs, with guides and embeds (free).
 - **[Khan Academy](https://www.khanacademy.org/math)** - Free video lessons and practice exercises across all math levels (free).
 - **[Libre Calculator](https://librecalculator.com/)** - Explore free, open-source calculators with worked steps, diagrams, and lessons.
 - **[Mathigon](https://mathigon.org)** - Explore maths through interactive courses and the Polypad tool (free).

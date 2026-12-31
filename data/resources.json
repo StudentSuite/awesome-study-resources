@@ -4410,6 +4410,13 @@
     "subsection": "Mathematics"
   },
   {
+    "name": "GraphingPilot",
+    "url": "https://graphingpilot.com/",
+    "description": "Plot functions, inequalities, and polar and parametric graphs, with guides and embeds (free).",
+    "section": "By Subject",
+    "subsection": "Mathematics"
+  },
+  {
     "name": "Online Statistics Education",
     "url": "https://onlinestatbook.com",
     "description": "Read a free interactive statistics textbook with simulations.",
