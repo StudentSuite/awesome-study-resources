@@ -1,5 +1,12 @@
 [
   {
+    "name": "JSONLocal Timetable Maker",
+    "url": "https://jsonlocal.com/timetable-maker",
+    "description": "Turns a class timetable into one shareable class link (free).",
+    "section": "Task, Time & Planning",
+    "subsection": null
+  },
+  {
     "name": "Conspecto",
     "url": "https://conspecto.org",
     "description": "Turn notes, PDFs, or lectures into interactive lessons with FSRS reviews (freemium).",
