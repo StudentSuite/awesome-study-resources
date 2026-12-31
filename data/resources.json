@@ -4828,5 +4828,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "OpenStudy",
+    "url": "https://dylanduong-work.github.io/OpenStudy/",
+    "description": "Turn lectures into flashcards you can check against the source (free, open source).",
+    "section": "Flashcards & Spaced Repetition",
+    "subsection": null
   }
 ]
