@@ -4828,5 +4828,12 @@
     "description": "Look up what grade a past paper mark got, by Cambridge syllabus and session (free).",
     "section": "Exam & Curriculum Prep",
     "subsection": "IGCSE"
+  },
+  {
+    "name": "高斯课堂（ai-teacher.me）",
+    "url": "https://ai-teacher.me/",
+    "description": "Practice junior-high geometry with interactive one-on-one AI explanations (freemium).",
+    "section": "By Subject",
+    "subsection": "Mathematics"
   }
 ]
