@@ -4877,5 +4877,12 @@
     "description": "Splits goals into subgoals with a daily streak; goal titles reach analytics (free).",
     "section": "Task, Time & Planning",
     "subsection": null
+  },
+  {
+    "name": "pyScratch",
+    "url": "https://sivochka.com/pyScratch/en/",
+    "description": "Edit Scratch projects as Python-like code and back to blocks (free).",
+    "section": "Building Software / Learn to Code",
+    "subsection": "Learn to Code"
   }
 ]
