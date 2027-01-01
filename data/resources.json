@@ -4849,5 +4849,12 @@
     "description": "Splits goals into subgoals with a daily streak; goal titles reach analytics (free).",
     "section": "Task, Time & Planning",
     "subsection": null
+  },
+  {
+    "name": "LetsFlash",
+    "url": "https://letsflash.org",
+    "description": "Say flashcard answers aloud and have them graded by speech (freemium).",
+    "section": "Flashcards & Spaced Repetition",
+    "subsection": null
   }
 ]
