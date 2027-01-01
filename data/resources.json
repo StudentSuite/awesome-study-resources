@@ -4849,5 +4849,19 @@
     "description": "Splits goals into subgoals with a daily streak; goal titles reach analytics (free).",
     "section": "Task, Time & Planning",
     "subsection": null
+  },
+  {
+    "name": "Walk and Guess",
+    "url": "https://walkandguess.com/",
+    "description": "Explore 3D historic world cities with live weather and cultural clues (free).",
+    "section": "By Subject",
+    "subsection": "Geography"
+  },
+  {
+    "name": "Wherele",
+    "url": "https://wherele.com/",
+    "description": "Identify 100+ world languages and regional accents on an interactive map (free).",
+    "section": "By Subject",
+    "subsection": "Foreign Languages"
   }
 ]
