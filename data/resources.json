@@ -4877,5 +4877,12 @@
     "description": "Splits goals into subgoals with a daily streak; goal titles reach analytics (free).",
     "section": "Task, Time & Planning",
     "subsection": null
+  },
+  {
+    "name": "Lingo Arena",
+    "url": "https://lingo-arena.com",
+    "description": "Learn language grammar and practice speaking with AI explanations (freemium).",
+    "section": "By Subject",
+    "subsection": "Foreign Languages"
   }
 ]
