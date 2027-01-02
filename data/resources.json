@@ -4912,5 +4912,12 @@
     "description": "Learn language grammar and practice speaking with AI explanations (freemium).",
     "section": "By Subject",
     "subsection": "Foreign Languages"
+  },
+  {
+    "name": "FlashcardMaker",
+    "url": "https://flashcardmaker.me/",
+    "description": "Create study flashcards from notes or documents with spaced-repetition review (freemium).",
+    "section": "Flashcards & Spaced Repetition",
+    "subsection": null
   }
 ]
