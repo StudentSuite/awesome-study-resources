@@ -1,5 +1,12 @@
 [
   {
+    "name": "Pascal to Bar Converter",
+    "url": "https://pascaltobar.online/",
+    "description": "Convert Pascal to bar exactly, with related pressure-unit equivalents (free).",
+    "section": "Diagramming & STEM Tools",
+    "subsection": null
+  },
+  {
     "name": "JSONLocal Timetable Maker",
     "url": "https://jsonlocal.com/timetable-maker",
     "description": "Turns a class timetable into one shareable class link (free).",
