@@ -367,6 +367,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 - **[Khan Academy Physics](https://www.khanacademy.org/science/physics)** - Free lessons and practice across the physics syllabus (free).
 - **[MinutePhysics](https://www.youtube.com/@minutephysics)** - Short animated videos explaining physics concepts clearly and concisely (free).
 - **[OpenStax Physics](https://openstax.org/details/books/physics)** - Read a free peer-reviewed physics textbook with practice problems.
+- **[Pascal to Bar Converter](https://pascaltobar.online/)** - Convert Pascal to bar exactly (1 bar = 100,000 Pa), with related pressure-unit equivalents (free).
 - **[PhET Simulations](https://phet.colorado.edu)** - Free interactive sims for physics, chemistry, and math (free).
 - **[Physics & Maths Tutor](https://www.physicsandmathstutor.com/physics-revision/)** - Free revision notes, topic questions, and past papers by exam board (free).
 - **[Physics LibreTexts](https://phys.libretexts.org)** - Read open-access physics textbooks from mechanics to quantum (free).
@@ -394,6 +395,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 - **[Khan Academy Chemistry](https://www.khanacademy.org/science/chemistry)** - Free lessons and practice across the chemistry syllabus (free).
 - **[LevlPrep](https://levlprep.com)** - Interactive organic chemistry mechanisms and AP Chemistry lessons with free notes (freemium).
 - **[Master Organic Chemistry](https://www.masterorganicchemistry.com)** - Clear guides and cheat sheets for organic chemistry (freemium).
+- **[Pascal to Bar Converter](https://pascaltobar.online/)** - Convert Pascal to bar exactly (1 bar = 100,000 Pa), with related pressure-unit equivalents (free).
 - **[PhET Simulations](https://phet.colorado.edu)** - Free interactive simulations for exploring reactions, atoms, and molecules (free).
 - **[Royal Society of Chemistry](https://edu.rsc.org)** - Shares chemistry lesson resources, practicals, and exam support (free).
 - **[The Organic Chemistry Tutor](https://www.youtube.com/@TheOrganicChemistryTutor)** - Step-by-step worked problems across chemistry and beyond (freemium).
@@ -1172,6 +1174,7 @@ Graph, compute, and sketch ideas.
 - **[Mathigon](https://mathigon.org)** - Explore interactive math lessons and manipulatives in the browser (free).
 - **[Mermaid](https://mermaid.js.org/)** - Draw flowcharts and diagrams from text, open source (free).
 - **[MolView](https://molview.org/)** - Explore molecules in 3D and build reaction diagrams in the browser (free).
+- **[Pascal to Bar Converter](https://pascaltobar.online/)** - Convert Pascal to bar exactly (1 bar = 100,000 Pa), with related pressure-unit equivalents (free).
 - **[PhET Simulations](https://phet.colorado.edu)** - Free interactive simulations for exploring physics, chemistry, biology, and math (free).
 - **[Printable Graph Papers](https://printablegraphpapers.com/)** - Print customizable coordinate planes and polar grids as PDFs (free).
 - **[Space Atlas](https://saramjh.github.io/space_atlas_student/)** - Explore interactive astronomy models and teacher activities (free).
