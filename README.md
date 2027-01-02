@@ -1172,7 +1172,6 @@ Graph, compute, and sketch ideas.
 - **[Mathigon](https://mathigon.org)** - Explore interactive math lessons and manipulatives in the browser (free).
 - **[Mermaid](https://mermaid.js.org/)** - Draw flowcharts and diagrams from text, open source (free).
 - **[MolView](https://molview.org/)** - Explore molecules in 3D and build reaction diagrams in the browser (free).
-- **[Pascal to Bar Converter](https://pascaltobar.online/)** - Convert Pascal to bar exactly (1 bar = 100,000 Pa), with related pressure-unit equivalents (free).
 - **[PhET Simulations](https://phet.colorado.edu)** - Free interactive simulations for exploring physics, chemistry, biology, and math (free).
 - **[Printable Graph Papers](https://printablegraphpapers.com/)** - Print customizable coordinate planes and polar grids as PDFs (free).
 - **[Space Atlas](https://saramjh.github.io/space_atlas_student/)** - Explore interactive astronomy models and teacher activities (free).
