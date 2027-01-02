@@ -1,6 +1,6 @@
 [
   {
-    "name": "JSONLocal Timetable Maker",
+    "name": "PSI to Bar Pressure Converter", "url": "https://psitobar.online/", "description": "Convert PSI and bar pressure units with NIST constants (free).", "section": "By Subject", "subsection": "Physics" }, { "name": "JSONLocal Timetable Maker",
     "url": "https://jsonlocal.com/timetable-maker",
     "description": "Turns a class timetable into one shareable class link (free).",
     "section": "Task, Time & Planning",
