@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-691-blue)
+![Resources](https://img.shields.io/badge/resources-698-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -34,10 +34,10 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | Icon | Section | Resources |
 | :-: | --- | :-: |
 | <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 137 |
-| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 417 |
+| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 420 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 15 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 22 |
-| <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 16 |
+| <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 20 |
 | <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 14 |
 | <span role="img" aria-label="AI and Academic Integrity icon">⚖️</span> | [AI & Academic Integrity](#ai--academic-integrity) | 10 |
 | <span role="img" aria-label="Diagramming and STEM Tools icon">📐</span> | [Diagramming & STEM Tools](#diagramming--stem-tools) | 13 |
@@ -299,11 +299,12 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Mathematics
 
 <details open>
-<summary>Mathematics (14 resources)</summary>
+<summary>Mathematics (15 resources)</summary>
 
 - **[3Blue1Brown](https://www.3blue1brown.com)** - Visual, intuition-first explanations of hard math ideas (free).
 - **[Art of Problem Solving](https://artofproblemsolving.com/)** - Practice competition and advanced math with adaptive problems, a wiki, and forums (freemium).
 - **[Brilliant](https://brilliant.org)** - Interactive courses that build intuition through problem solving (freemium).
+- **[CalcNest](https://calcnest.top/)** - Browse 295 browser-based calculators for math, finance, health, dates, and units (free).
 - **[Calculator Campus](https://www.calculatorcampus.com/)** - Use free practical calculators with formulas, examples, and named sources.
 - **[Corbettmaths](https://corbettmaths.com/)** - Free Maths questions, worksheets, and videos by GCSE and A-Level topic (free).
 - **[Derivative Calculator AI](https://derivativecalculatorai.com/)** - Solve derivatives, integrals and limits step by step, with answer checking (free).
@@ -359,10 +360,11 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Physics
 
 <details open>
-<summary>Physics (15 resources)</summary>
+<summary>Physics (16 resources)</summary>
 
 - **[Flipping Physics](https://www.flippingphysics.com)** - Free video lessons aligned to AP and intro physics (free).
 - **[HyperPhysics](https://hyperphysics.gsu.edu/hbase/index.html)** - Free concept map linking every core physics topic (free).
+- **[Iron Filings Simulator](https://shabsand.github.io/iron-filings-simulator/)** - Drag bar magnets under iron filings to see magnetic field patterns (free).
 - **[Isaac Physics](https://isaacscience.org)** - Free, problem-based physics learning platform built by the University of Cambridge (free).
 - **[Khan Academy Physics](https://www.khanacademy.org/science/physics)** - Free lessons and practice across the physics syllabus (free).
 - **[MinutePhysics](https://www.youtube.com/@minutephysics)** - Short animated videos explaining physics concepts clearly and concisely (free).
@@ -551,7 +553,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Foreign Languages
 
 <details open>
-<summary>Foreign Languages (14 resources)</summary>
+<summary>Foreign Languages (15 resources)</summary>
 
 - **[Busuu](https://www.busuu.com/en)** - Structured lessons with feedback from native speakers across 20+ languages (freemium).
 - **[By Ear](https://deoido.recordarpalabras.com/en/)** - Practise spelling five words a day from how they sound (free).
@@ -563,6 +565,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 - **[JLPT Read](https://jlptread.com/jlpt-reading)** - Read graded Japanese stories from N5 to N1 with audio and toggleable furigana (freemium).
 - **[Language Reactor](https://www.languagereactor.com)** - Learn languages from real video and subtitles (freemium).
 - **[Language Transfer](https://www.languagetransfer.org/)** - Learn a language from audio courses built on understanding, not memorizing (free).
+- **[Lingo Arena](https://lingo-arena.com)** - Learn language grammar and practice speaking with AI explanations (freemium).
 - **[LingQ](https://www.lingq.com)** - Teaches vocabulary in context by reading and listening to real texts (freemium).
 - **[Memrise](https://www.memrise.com)** - Vocabulary and listening practice with native-speaker videos (freemium).
 - **[OpenExam Hub](https://openexamhub.org/exams)** - Builds a day-by-day plan from official language-exam materials (free, open source).
@@ -1038,7 +1041,6 @@ Capture, link, and organize what you learn.
 - **[Obsidian](https://obsidian.md)** - Local-first linked notes with a large plugin ecosystem (free).
 - **[ORANO](https://oranoai.com)** - Turns saved videos and articles into searchable summaries and plans (freemium).
 - **[RemNote](https://www.remnote.com)** - Notes with built-in spaced-repetition flashcards (freemium).
-- **[ReMynd](https://remyndai.com)** - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support (freemium).
 - **[Roam Research](https://roamresearch.com)** - Links notes bidirectionally to build a networked knowledge base (paid).
 - **[Stackboard](https://getstackboard.com)** - Organizes class links into spaces and stacks on Chrome's new tab page (freemium).
 - **[Zettlr](https://www.zettlr.com/)** - Open-source Markdown editor built for long academic writing (free).
@@ -1086,18 +1088,22 @@ Remember more with less rereading.
 Plan the week, protect the deadlines.
 
 <details open>
-<summary>Task, Time & Planning (16 resources)</summary>
+<summary>Task, Time & Planning (20 resources)</summary>
 
 - **[CalcAttendance](https://calcattendance.com/)** - See how many classes you can safely miss (free).
 - **[Dopastep](https://dopastep.com/)** - Splits a task into small steps with synced focus and break cycles (freemium).
 - **[Focus Sprint](https://zhukovskyi.space/apps/focus-sprint/)** - Starts study sessions with five-minute sprints and blocks distracting phone apps (freemium).
+- **[Focusloops ADHD Student Planner 2027](https://focusloops.co.uk/shop/adhd-student-planner-2027/)** - Track courses, deadlines and exams from January to August 2027 (paid).
 - **[Focusmate](https://www.focusmate.com/)** - Study alongside a partner in live virtual coworking sessions (freemium).
+- **[Goal Tracker](https://goaltracker.online/)** - Splits goals into subgoals with a daily streak; goal titles reach analytics (free).
 - **[Google Calendar](https://calendar.google.com)** - Free scheduling that syncs everywhere (free).
 - **[Habitica](https://habitica.com)** - Turns habits and to-dos into a role-playing game with streaks (free).
+- **[JSONLocal Timetable Maker](https://jsonlocal.com/timetable-maker)** - Turns a class timetable into one shareable class link (free).
 - **[Kiri](https://project-kiri.com/)** - Times focus blocks on your laptop with a task list and background sounds (freemium).
 - **[Lectern](https://mthsluna.github.io/lectern/)** - Times study sessions, blocks distracting sites, and writes a weekly report (free, open source).
 - **[Motion](https://www.usemotion.com)** - Uses AI to auto-schedule tasks and timeblock them on your calendar (paid).
 - **[MyStudyLife](https://mystudylife.com/)** - Student planner for timetables, assignments, and deadlines, premium tier costs extra (freemium).
+- **[NoMo](https://nomoinc.co/)** - Times study sessions and blocks distracting iPhone apps while an island village grows (freemium).
 - **[Notion Calendar](https://www.notion.com/product/calendar)** - Free calendar that connects to your Notion workspace (free).
 - **[SimplestCalc](https://simplestcalc.com/grades-calculator)** - Calculate current, final and weighted grades as you type (free).
 - **[TickTick](https://ticktick.com)** - Tasks, calendar, and a built-in Pomodoro timer (freemium).
