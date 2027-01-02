@@ -4888,7 +4888,20 @@
   {
     "name": "Wherele for Teachers",
     "url": "https://wherele.com/for-teachers",
-    "description": "Train listening skills across 100+ world languages and regional accents on a map (free).",
+    "description": "Train listening skills across 100+ world languages and regional accents on a map (free)."
+    "section": "By Subject",
+    "subsection": "Foreign Languages"
+  }
+    "name": "pyScratch",
+    "url": "https://sivochka.com/pyScratch/en/",
+    "description": "Edit Scratch projects as Python-like code and back to blocks (free).",
+    "section": "Building Software / Learn to Code",
+    "subsection": "Learn to Code"
+  },
+  {
+    "name": "Lingo Arena",
+    "url": "https://lingo-arena.com",
+    "description": "Learn language grammar and practice speaking with AI explanations (freemium).",
     "section": "By Subject",
     "subsection": "Foreign Languages"
   }
