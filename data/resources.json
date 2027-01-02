@@ -6,8 +6,7 @@
     "section": "Task, Time & Planning",
     "subsection": null
   },
-  {
-    "name": "Conspecto",
+  {"name": "Joule to Calorie Converter", "url": "https://jouletocalorie.online/", "description": "Convert joules and calories across thermochemical, International Table and food standards, with formula shown (free).", "section": "By Subject", "subsection": "Physics"}, {"name": "Conspecto",
     "url": "https://conspecto.org",
     "description": "Turn notes, PDFs, or lectures into interactive lessons with FSRS reviews (freemium).",
     "section": "Flashcards & Spaced Repetition",
