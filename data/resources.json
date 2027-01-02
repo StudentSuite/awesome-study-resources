@@ -4886,6 +4886,19 @@
     "subsection": null
   },
   {
+    "name": "Walk and Guess for Teachers",
+    "url": "https://walkandguess.com/for-teachers/",
+    "description": "Practice world geography, climate, and cultural landmarks across 180+ countries in classrooms (free).",
+    "section": "By Subject",
+    "subsection": "Geography"
+  },
+  {
+    "name": "Wherele for Teachers",
+    "url": "https://wherele.com/for-teachers",
+    "description": "Train listening skills across 100+ world languages and regional accents on a map (free)."
+    "section": "By Subject",
+    "subsection": "Foreign Languages"
+  }
     "name": "pyScratch",
     "url": "https://sivochka.com/pyScratch/en/",
     "description": "Edit Scratch projects as Python-like code and back to blocks (free).",
