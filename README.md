@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-698-blue)
+![Resources](https://img.shields.io/badge/resources-699-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -41,7 +41,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | <span role="img" aria-label="Writing, Citations and Reference icon">✍️</span> | [Writing, Citations & Reference](#writing-citations--reference) | 14 |
 | <span role="img" aria-label="AI and Academic Integrity icon">⚖️</span> | [AI & Academic Integrity](#ai--academic-integrity) | 10 |
 | <span role="img" aria-label="Diagramming and STEM Tools icon">📐</span> | [Diagramming & STEM Tools](#diagramming--stem-tools) | 13 |
-| <span role="img" aria-label="Building Software / Learn to Code icon">💻</span> | [Building Software / Learn to Code](#building-software--learn-to-code) | 20 |
+| <span role="img" aria-label="Building Software / Learn to Code icon">💻</span> | [Building Software / Learn to Code](#building-software--learn-to-code) | 21 |
 | <span role="img" aria-label="YouTube Channels We Trust icon">▶️</span> | [YouTube Channels We Trust](#youtube-channels-we-trust) | 17 |
 | <span role="img" aria-label="Great Textbooks icon">📕</span> | [Great Textbooks](#great-textbooks) | 10 |
 
@@ -1197,7 +1197,7 @@ Go from first line to shipped project.
 ### Learn to Code
 
 <details open>
-<summary>Learn to Code (10 resources)</summary>
+<summary>Learn to Code (11 resources)</summary>
 
 - **[Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)** - Free online Python book with hands-on file, spreadsheet, and web automation projects (free).
 - **[Codecademy](https://www.codecademy.com)** - Interactive coding lessons across many languages and career paths (freemium).
@@ -1206,6 +1206,7 @@ Go from first line to shipped project.
 - **[Full Stack Open](https://fullstackopen.com)** - Learn modern web development with a free University of Helsinki course.
 - **[GitHub Student Developer Pack](https://education.github.com/pack)** - Free developer tools and credits for verified students (free).
 - **[MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn_web_development)** - Free, definitive reference and tutorials for HTML, CSS, and JavaScript (free).
+- **[pyScratch](https://sivochka.com/pyScratch/en/)** - Edit Scratch projects as Python-like code and back to blocks (free).
 - **[The Missing Semester of Your CS Education](https://missing.csail.mit.edu/)** - Learn shell, Git, and debugging through MIT lecture notes and videos (free).
 - **[The Odin Project](https://www.theodinproject.com)** - Free project-based path into web development (free).
 - **[Visual Studio Code](https://code.visualstudio.com)** - Free, extensible code editor from Microsoft (free).
