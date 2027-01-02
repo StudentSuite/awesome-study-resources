@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-699-blue)
+![Resources](https://img.shields.io/badge/resources-702-blue)
 ![Sections](https://img.shields.io/badge/sections-11-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-blue.svg)](CHANGELOG.md)
 
@@ -34,7 +34,7 @@ This list covers exam, curriculum, and subject-specific study material. [Awesome
 | Icon | Section | Resources |
 | :-: | --- | :-: |
 | <span role="img" aria-label="Exam and Curriculum Prep icon">📝</span> | [Exam & Curriculum Prep](#exam--curriculum-prep) | 137 |
-| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 420 |
+| <span role="img" aria-label="By Subject icon">📚</span> | [By Subject](#by-subject) | 423 |
 | <span role="img" aria-label="Notes and Knowledge Management icon">🗒️</span> | [Notes & Knowledge Management](#notes--knowledge-management) | 15 |
 | <span role="img" aria-label="Flashcards and Spaced Repetition icon">🧠</span> | [Flashcards & Spaced Repetition](#flashcards--spaced-repetition) | 22 |
 | <span role="img" aria-label="Task, Time and Planning icon">⏰</span> | [Task, Time & Planning](#task-time--planning) | 20 |
@@ -553,7 +553,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Foreign Languages
 
 <details open>
-<summary>Foreign Languages (15 resources)</summary>
+<summary>Foreign Languages (16 resources)</summary>
 
 - **[Busuu](https://www.busuu.com/en)** - Structured lessons with feedback from native speakers across 20+ languages (freemium).
 - **[By Ear](https://deoido.recordarpalabras.com/en/)** - Practise spelling five words a day from how they sound (free).
@@ -570,6 +570,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 - **[Memrise](https://www.memrise.com)** - Vocabulary and listening practice with native-speaker videos (freemium).
 - **[OpenExam Hub](https://openexamhub.org/exams)** - Builds a day-by-day plan from official language-exam materials (free, open source).
 - **[Tatoeba](https://tatoeba.org/)** - Searches example sentences with translations in hundreds of languages (free).
+- **[Wherele for Teachers](https://wherele.com/for-teachers)** - Train listening skills across 100+ world languages and regional accents on a map (free).
 
 </details>
 
@@ -709,7 +710,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Geography
 
 <details open>
-<summary>Geography (12 resources)</summary>
+<summary>Geography (13 resources)</summary>
 
 - **[BBC Bitesize](https://www.bbc.co.uk/bitesize)** - Free curriculum-aligned geography revision (free).
 - **[Cool Geography](https://www.coolgeography.co.uk)** - Learn geography with lessons and case studies from Year 7 through A-Level (freemium).
@@ -722,6 +723,7 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 - **[Seneca Learning](https://senecalearning.com)** - Revise geography with interactive lessons (freemium).
 - **[Seterra](https://www.seterra.com/)** - Practice map quizzes on countries, capitals and flags (free).
 - **[The Geography Hub](https://learngeographyonline.com)** - Free GCSE geography past papers, explainer articles, and a glossary (free).
+- **[Walk and Guess for Teachers](https://walkandguess.com/for-teachers/)** - Practice world geography, climate, and cultural landmarks across 180+ countries in classrooms (free).
 - **[WikiCards World Capitals Quiz](https://playwikicards.com/world-capitals-quiz/)** - Practice 20 world capitals a day, with answers (free).
 
 </details>
@@ -804,11 +806,12 @@ Flagship picks per subject: mix a strong site, a channel, and a practice tool.
 ### Health and Social Care
 
 <details open>
-<summary>Health and Social Care (10 resources)</summary>
+<summary>Health and Social Care (11 resources)</summary>
 
 - **[BBC Bitesize](https://www.bbc.co.uk/bitesize)** - Free curriculum-aligned Health and Social Care revision (free).
 - **[Get Revising](https://getrevising.co.uk/resources/level/gcse/subjects/health_and_social_care)** - Free class notes, flashcards, and quizzes for GCSE Health and Social Care (free).
 - **[NHS](https://www.nhs.uk/)** - Explains conditions, treatments, and care services in plain language (free).
+- **[Nursing Exam Lab](https://nursingexamlab.com/tools)** - Practice nursing questions, calculate dosages, and look up US program passing grades (freemium).
 - **[OpenLearn Health and Social Care](https://www.open.edu/openlearn/health-sports-psychology/health-and-social-care-pathway)** - Free Open University introductory courses on social care, nursing, and mental health (free).
 - **[Revision Genie](https://www.revisiongenie.com/subject/gcse/health-and-social-care)** - AI tutor with free practice questions for GCSE Health and Social Care (freemium).
 - **[Social Care Institute for Excellence](https://www.scie.org.uk/)** - Free guidance on social care practice, safeguarding, and policy (free).
