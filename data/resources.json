@@ -4912,5 +4912,12 @@
     "description": "Learn language grammar and practice speaking with AI explanations (freemium).",
     "section": "By Subject",
     "subsection": "Foreign Languages"
+  },
+  {
+    "name": "StudiesTimer",
+    "url": "https://studiestimer.com/",
+    "description": "Times study sessions with Pomodoro, countdown or stopwatch, no sign-up needed (freemium).",
+    "section": "Task, Time & Planning",
+    "subsection": null
   }
 ]
